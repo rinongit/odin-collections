@@ -9,24 +9,6 @@
     "posterShape": "landscape",
     "videos": [
       {
-        "id": "tt36437006",
-        "title": "Girl Climber",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/gy1Z9iTbAyuuf8bTgg4i36LpxGJ.jpg",
-        "released": "2025-05-24"
-      },
-      {
-        "id": "tt37538335",
-        "title": "LEGO Friends: Heartlake the Musical",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6PMMEU8eHSN0TlPG6koC8EEvavx.jpg",
-        "released": "2026-10-16"
-      },
-      {
-        "id": "tt32572716",
-        "title": "The Truth and Tragedy of Moriah Wilson",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
-        "released": "2026-03-19"
-      },
-      {
         "id": "tt39260895",
         "title": "Pyaar Prema Kalyanam",
         "thumbnail": "https://image.tmdb.org/t/p/w500/AjaNAeMXOrK9n0YqGqX0Lz5qxYu.jpg",
@@ -45,28 +27,10 @@
         "released": "2026-02-06"
       },
       {
-        "id": "tt39398878",
-        "title": "Miguel Ángel Blanco: The 48 Hours That Changed Spain",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/y8PN5CRJZf6PSbY5teEMR4eBHcw.jpg",
-        "released": "2026-07-10"
-      },
-      {
         "id": "tt39367471",
         "title": "Taylor Tomlinson: Prodigal Daughter",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5n85A8bspgGBhIZ2HnNfbbr6GRe.jpg",
         "released": "2026-02-24"
-      },
-      {
-        "id": "tt34724686",
-        "title": "Brawlers",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jbZ1HbrM5Cf6U7mnJLQV6Td9L2s.jpg",
-        "released": "2026-04-15"
-      },
-      {
-        "id": "tt39320452",
-        "title": "Miracle: The Boys of '80",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zmMlJPZremA7iSqzg3SgZTXR28Z.jpg",
-        "released": "2026-01-30"
       },
       {
         "id": "tt41300402",
@@ -75,10 +39,70 @@
         "released": "2026-05-31"
       },
       {
-        "id": "tt32129938",
-        "title": "The Marked Woman",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dyUZ6IKbzmgtdshHevJahpH51Eq.jpg",
-        "released": "2026-06-05"
+        "id": "tt39453578",
+        "title": "Un Buen Abogado",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5gLUXJZzyL1GQAAGdfnz1KEH8gj.jpg",
+        "released": "2026-09-11"
+      },
+      {
+        "id": "tt44535692",
+        "title": "The Last Salute",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vcwG27XxJ7adAOfYiON8IjPUfSX.jpg",
+        "released": "2026-08-26"
+      },
+      {
+        "id": "tt39182249",
+        "title": "Kidnapped in Her Own Home: The Martha Carelli Story",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/24o9ECIyaEBxAEUXLqes4LsAwuD.jpg",
+        "released": "2026-05-02"
+      },
+      {
+        "id": "tt38188489",
+        "title": "Sommore: Chandelier Fly",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tHPMQFFmAMdTwg9s2hDlsSIyW2a.jpg",
+        "released": "2026-02-17"
+      },
+      {
+        "id": "tt39320452",
+        "title": "Miracle: The Boys of '80",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zmMlJPZremA7iSqzg3SgZTXR28Z.jpg",
+        "released": "2026-01-30"
+      },
+      {
+        "id": "tt39354078",
+        "title": "Yoh! Bestie",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
+        "released": "2026-02-06"
+      },
+      {
+        "id": "tt32155665",
+        "title": "53 Sundays",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/olk6MkfHFWEpWmhQn6Mb4jNqspm.jpg",
+        "released": "2026-03-26"
+      },
+      {
+        "id": "tt36437006",
+        "title": "Girl Climber",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gy1Z9iTbAyuuf8bTgg4i36LpxGJ.jpg",
+        "released": "2025-05-24"
+      },
+      {
+        "id": "tt37538335",
+        "title": "LEGO Friends: Heartlake the Musical",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6PMMEU8eHSN0TlPG6koC8EEvavx.jpg",
+        "released": "2026-10-16"
+      },
+      {
+        "id": "tt39398878",
+        "title": "Miguel Ángel Blanco: The 48 Hours That Changed Spain",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y8PN5CRJZf6PSbY5teEMR4eBHcw.jpg",
+        "released": "2026-07-10"
+      },
+      {
+        "id": "tt31390893",
+        "title": "Raja Shivaji",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hljQF3Ly6PzQe7iaNs9fmFuBYWj.jpg",
+        "released": "2026-05-01"
       },
       {
         "id": "tt9859238",
@@ -87,22 +111,16 @@
         "released": "2026-10-07"
       },
       {
-        "id": "tt32362890",
-        "title": "Thrash",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/adk8weka3O5648g3de4z3y4aE7G.jpg",
-        "released": "2026-04-09"
+        "id": "tt32642706",
+        "title": "The Rip",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
+        "released": "2026-01-13"
       },
       {
-        "id": "tt39646510",
-        "title": "One Last Order",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
-        "released": "2026-03-06"
-      },
-      {
-        "id": "tt39453578",
-        "title": "Un Buen Abogado",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5gLUXJZzyL1GQAAGdfnz1KEH8gj.jpg",
-        "released": "2026-09-11"
+        "id": "tt39379814",
+        "title": "Bruce Bruce: I Ain't Playin'",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/evZxpA5suqQpfO5Mh2MRakMkQyz.jpg",
+        "released": "2026-03-03"
       },
       {
         "id": "tt39400541",
@@ -117,106 +135,22 @@
         "released": "2026-07-02"
       },
       {
-        "id": "tt39379814",
-        "title": "Bruce Bruce: I Ain't Playin'",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/evZxpA5suqQpfO5Mh2MRakMkQyz.jpg",
-        "released": "2026-03-03"
-      },
-      {
-        "id": "tt32268992",
-        "title": "Sacrifice",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg",
-        "released": "2025-09-06"
-      },
-      {
-        "id": "tt43708434",
-        "title": "Instadocs: The Prediction Games",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cFy3ShFy7tJLOrjXRHetQEpTAO5.jpg",
-        "released": "2026-07-26"
-      },
-      {
-        "id": "tt6933238",
-        "title": "UNABOMBER",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-        "released": "2026-09-25"
-      },
-      {
-        "id": "tt39354078",
-        "title": "Yoh! Bestie",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9wBzRaeWfELNOPmcvOVTmB3kDEl.jpg",
-        "released": "2026-02-06"
-      },
-      {
-        "id": "tt38265603",
-        "title": "Pradhama Drishtiya Kuttakkar",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
-        "released": "2026-09-11"
-      },
-      {
-        "id": "tt32268156",
-        "title": "The Last House",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg",
-        "released": "2026-08-06"
-      },
-      {
-        "id": "tt50828463",
-        "title": "Nate Bargatze: Good for Nathan",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
-        "released": "2026-11-24"
-      },
-      {
-        "id": "tt27548557",
-        "title": "Dhamaal 4",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg",
-        "released": "2026-07-10"
-      },
-      {
-        "id": "tt31390893",
-        "title": "Raja Shivaji",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/hljQF3Ly6PzQe7iaNs9fmFuBYWj.jpg",
-        "released": "2026-05-01"
-      },
-      {
-        "id": "tt32155665",
-        "title": "53 Sundays",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/olk6MkfHFWEpWmhQn6Mb4jNqspm.jpg",
-        "released": "2026-03-26"
-      },
-      {
-        "id": "tt38674977",
-        "title": "Made in Korea",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/n6gCKjagOFsU4arFngUq2QqR1jv.jpg",
-        "released": "2026-03-12"
-      },
-      {
         "id": "tt37803364",
         "title": "Possible Love",
         "thumbnail": "https://image.tmdb.org/t/p/w500/1ERGPNiKtnEcsvJS1ywsmqmcIDO.jpg",
         "released": "2026-09-06"
       },
       {
-        "id": "tt38843957",
-        "title": "Mary Beth Barone: Galaxy Brain",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ouLtBhnTkpmgxzASXgMUTootCDx.jpg",
-        "released": "2026-07-28"
+        "id": "tt32362890",
+        "title": "Thrash",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/adk8weka3O5648g3de4z3y4aE7G.jpg",
+        "released": "2026-04-09"
       },
       {
-        "id": "tt32642706",
-        "title": "The Rip",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4wsYWH73Hb1B6noGIFaRQSAkuXj.jpg",
-        "released": "2026-01-13"
-      },
-      {
-        "id": "tt39792948",
-        "title": "Louis Theroux: Inside the Manosphere",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
-        "released": "2026-03-10"
-      },
-      {
-        "id": "tt42456008",
-        "title": "Poldi",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/euscz6PC9uHa2oLybmBUtgdyafh.jpg",
-        "released": "2026-06-04"
+        "id": "tt6933238",
+        "title": "UNABOMBER",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
+        "released": "2026-09-25"
       },
       {
         "id": "tt48500521",
@@ -231,16 +165,58 @@
         "released": "2026-02-06"
       },
       {
-        "id": "tt38188489",
-        "title": "Sommore: Chandelier Fly",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tHPMQFFmAMdTwg9s2hDlsSIyW2a.jpg",
-        "released": "2026-02-17"
+        "id": "tt39646510",
+        "title": "One Last Order",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ept9ZKHko1JbYPHEUxMK9cf6tzy.jpg",
+        "released": "2026-03-06"
       },
       {
-        "id": "tt44535692",
-        "title": "The Last Salute",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vcwG27XxJ7adAOfYiON8IjPUfSX.jpg",
-        "released": "2026-08-26"
+        "id": "tt50828463",
+        "title": "Nate Bargatze: Good for Nathan",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fho1KwBlnQZjnup5LYNLxEGkGpn.jpg",
+        "released": "2026-11-24"
+      },
+      {
+        "id": "tt38265603",
+        "title": "Pradhama Drishtiya Kuttakkar",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yJ78kbekUBZMcxla1lXABI9o2wL.jpg",
+        "released": "2026-09-11"
+      },
+      {
+        "id": "tt32268156",
+        "title": "The Last House",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg",
+        "released": "2026-08-06"
+      },
+      {
+        "id": "tt43708434",
+        "title": "Instadocs: The Prediction Games",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cFy3ShFy7tJLOrjXRHetQEpTAO5.jpg",
+        "released": "2026-07-26"
+      },
+      {
+        "id": "tt34724686",
+        "title": "Brawlers",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jbZ1HbrM5Cf6U7mnJLQV6Td9L2s.jpg",
+        "released": "2026-04-15"
+      },
+      {
+        "id": "tt27548557",
+        "title": "Dhamaal 4",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oVij5aEEE6iI4PxB4i0CgKp8h0m.jpg",
+        "released": "2026-07-10"
+      },
+      {
+        "id": "tt32129938",
+        "title": "The Marked Woman",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dyUZ6IKbzmgtdshHevJahpH51Eq.jpg",
+        "released": "2026-06-05"
+      },
+      {
+        "id": "tt42456008",
+        "title": "Poldi",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/euscz6PC9uHa2oLybmBUtgdyafh.jpg",
+        "released": "2026-06-04"
       },
       {
         "id": "tt28650488",
@@ -249,10 +225,34 @@
         "released": "2026-03-28"
       },
       {
-        "id": "tt39182249",
-        "title": "Kidnapped in Her Own Home: The Martha Carelli Story",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/24o9ECIyaEBxAEUXLqes4LsAwuD.jpg",
-        "released": "2026-05-02"
+        "id": "tt32572716",
+        "title": "The Truth and Tragedy of Moriah Wilson",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zoa2XatA43nKhF1kx8nVcVyH1M0.jpg",
+        "released": "2026-03-19"
+      },
+      {
+        "id": "tt38843957",
+        "title": "Mary Beth Barone: Galaxy Brain",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ouLtBhnTkpmgxzASXgMUTootCDx.jpg",
+        "released": "2026-07-28"
+      },
+      {
+        "id": "tt39792948",
+        "title": "Louis Theroux: Inside the Manosphere",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
+        "released": "2026-03-10"
+      },
+      {
+        "id": "tt32268992",
+        "title": "Sacrifice",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aq09lGYP1rK0tzse4dJRvYK87od.jpg",
+        "released": "2025-09-06"
+      },
+      {
+        "id": "tt38674977",
+        "title": "Made in Korea",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n6gCKjagOFsU4arFngUq2QqR1jv.jpg",
+        "released": "2026-03-12"
       },
       {
         "id": "tt43738050",
@@ -267,34 +267,10 @@
         "released": "2026-11-08"
       },
       {
-        "id": "tt33603921",
-        "title": "Joe's College Road Trip",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jWGOCUlzF4aCVLwHoiuqWWfhcrA.jpg",
-        "released": "2026-02-12"
-      },
-      {
-        "id": "tt49625485",
-        "title": "Janelle James: How Romantic",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/hhD5PWRryAolTefkktbk3SNj4c6.jpg",
-        "released": "2026-11-10"
-      },
-      {
         "id": "tt43675910",
         "title": "Tribeca 25",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5P47hA9u2EvznfDts4ZdFTK4oQt.jpg",
         "released": "2026-09-11"
-      },
-      {
-        "id": "tt14338246",
-        "title": "Ustaad Bhagat Singh",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8n4ypYQWztEXlR8JxD0fctdKwfC.jpg",
-        "released": "2026-03-18"
-      },
-      {
-        "id": "tt39533190",
-        "title": "Sing Geetham",
-        "thumbnail": "https://images.justwatch.com/poster/347368293/s332/img",
-        "released": "2026-01-01"
       },
       {
         "id": "tt33402927",
@@ -303,28 +279,10 @@
         "released": "2026-09-12"
       },
       {
-        "id": "tt40001699",
-        "title": "Here the Whole Time",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/y3zqa6qmLz2C2bUImOgYs6JxDNT.jpg",
-        "released": "2026-06-09"
-      },
-      {
-        "id": "tt39196792",
-        "title": "This Is I",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/boHSYETk8wTjdM1dX3vmPq4NyKd.jpg",
-        "released": "2026-02-09"
-      },
-      {
-        "id": "tt38589464",
-        "title": "Feel My Voice",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4Tf0qTA73XLhBnfP6YgvqtLZBnt.jpg",
-        "released": "2026-04-03"
-      },
-      {
-        "id": "tt39901552",
-        "title": "Jeff Ross: Take a Banana for the Ride",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/LWFJ6K3FF9G04z1Ntq9SigLMjt.jpg",
-        "released": "2026-03-24"
+        "id": "tt49625485",
+        "title": "Janelle James: How Romantic",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hhD5PWRryAolTefkktbk3SNj4c6.jpg",
+        "released": "2026-11-10"
       },
       {
         "id": "tt48434154",
@@ -339,28 +297,16 @@
         "released": "2026-01-22"
       },
       {
-        "id": "tt39307872",
-        "title": "One Last Adventure: The Making of Stranger Things 5",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
-        "released": "2026-01-11"
+        "id": "tt48347106",
+        "title": "Crowyokan",
+        "thumbnail": "https://images.justwatch.com/poster/354891812/s332/img",
+        "released": "2026-01-01"
       },
       {
-        "id": "tt35064672",
-        "title": "Cocktail 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg",
-        "released": "2026-06-19"
-      },
-      {
-        "id": "tt39750664",
-        "title": "Overacting",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rve2a7JXJbXivl0JakEWgc9Fhwh.jpg",
-        "released": "2026-11-04"
-      },
-      {
-        "id": "tt41559856",
-        "title": "Yiya Murano: Death at Tea Time",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5uRgn0Qt7Qxs6rAfdOh2t75Oboh.jpg",
-        "released": "2026-04-16"
+        "id": "tt38589464",
+        "title": "Feel My Voice",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4Tf0qTA73XLhBnfP6YgvqtLZBnt.jpg",
+        "released": "2026-04-03"
       },
       {
         "id": "tt23148884",
@@ -369,64 +315,10 @@
         "released": "2026-09-29"
       },
       {
-        "id": "tt39239818",
-        "title": "Haiku",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
-        "released": "2026-10-23"
-      },
-      {
-        "id": "tt32547691",
-        "title": "Pressure",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
-        "released": "2026-05-28"
-      },
-      {
-        "id": "tt39107065",
-        "title": "My Crazy Feminist Girlfriend",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
-        "released": "2026-12-03"
-      },
-      {
-        "id": "tt31049299",
-        "title": "Animals",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-        "released": "2026-10-08"
-      },
-      {
-        "id": "tt41559858",
-        "title": "Fito Páez: The World Within a Song",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5Olp4wGl2XEGkjVebukgZljYW3Q.jpg",
-        "released": "2026-09-03"
-      },
-      {
-        "id": "tt38109660",
-        "title": "Golden Kamuy -The Abashiri Prison Raid-",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/a9W2203QLRqBT3a6EVDECc8g9Y2.jpg",
-        "released": "2026-03-13"
-      },
-      {
-        "id": "tt33538438",
-        "title": "Maa Behen",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/EgZ6zjG0NAy04Bueb6dF1Zxg4X.jpg",
-        "released": "2026-06-04"
-      },
-      {
-        "id": "tt39150120",
-        "title": "The AI Doc: Or How I Became an Apocaloptimist",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
-        "released": "2026-01-27"
-      },
-      {
-        "id": "tt36823912",
-        "title": "The Child",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/y3oxSIOM8NJulwUITCMP1P3GnIs.jpg",
-        "released": "2026-11-13"
-      },
-      {
-        "id": "tt39390582",
-        "title": "Hanuman Ansh",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
-        "released": "2026-08-07"
+        "id": "tt33603921",
+        "title": "Joe's College Road Trip",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jWGOCUlzF4aCVLwHoiuqWWfhcrA.jpg",
+        "released": "2026-02-12"
       },
       {
         "id": "tt44568097",
@@ -435,28 +327,40 @@
         "released": "2026-09-30"
       },
       {
+        "id": "tt39533190",
+        "title": "Sing Geetham",
+        "thumbnail": "https://images.justwatch.com/poster/347368293/s332/img",
+        "released": "2026-01-01"
+      },
+      {
+        "id": "tt14338246",
+        "title": "Ustaad Bhagat Singh",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8n4ypYQWztEXlR8JxD0fctdKwfC.jpg",
+        "released": "2026-03-18"
+      },
+      {
+        "id": "tt39750664",
+        "title": "Overacting",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rve2a7JXJbXivl0JakEWgc9Fhwh.jpg",
+        "released": "2026-11-04"
+      },
+      {
         "id": "tt43088166",
         "title": "Kylie - Tension Tour Live",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xuR4AcijnQhz0wGAmETb9ippes9.jpg",
         "released": "2026-05-27"
       },
       {
-        "id": "tt41617470",
-        "title": "Desire",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3bEqHqeaQlFykaLQ7N4gDkIvL5w.jpg",
-        "released": "2026-04-19"
+        "id": "tt41559858",
+        "title": "Fito Páez: The World Within a Song",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Olp4wGl2XEGkjVebukgZljYW3Q.jpg",
+        "released": "2026-09-03"
       },
       {
-        "id": "tt44825373",
-        "title": "SCTV: The Greatest Show You've Never Heard Of",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
-        "released": "2026-10-30"
-      },
-      {
-        "id": "tt39444813",
-        "title": "Lainey Wilson: Keepin' Country Cool",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/axIiOZ0yVD258CTpbw7mTF9h6Ph.jpg",
-        "released": "2026-04-22"
+        "id": "tt39196792",
+        "title": "This Is I",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/boHSYETk8wTjdM1dX3vmPq4NyKd.jpg",
+        "released": "2026-02-09"
       },
       {
         "id": "tt36626888",
@@ -465,10 +369,100 @@
         "released": "2026-08-07"
       },
       {
-        "id": "tt48347106",
-        "title": "Crowyokan",
-        "thumbnail": "https://images.justwatch.com/poster/354891812/s332/img",
-        "released": "2026-01-01"
+        "id": "tt40001699",
+        "title": "Here the Whole Time",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y3zqa6qmLz2C2bUImOgYs6JxDNT.jpg",
+        "released": "2026-06-09"
+      },
+      {
+        "id": "tt39307872",
+        "title": "One Last Adventure: The Making of Stranger Things 5",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iX3ccl1TUNZgu4cNUm1pRLcevww.jpg",
+        "released": "2026-01-11"
+      },
+      {
+        "id": "tt44825373",
+        "title": "SCTV: The Greatest Show You've Never Heard Of",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
+        "released": "2026-10-30"
+      },
+      {
+        "id": "tt41559856",
+        "title": "Yiya Murano: Death at Tea Time",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5uRgn0Qt7Qxs6rAfdOh2t75Oboh.jpg",
+        "released": "2026-04-16"
+      },
+      {
+        "id": "tt39901552",
+        "title": "Jeff Ross: Take a Banana for the Ride",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/LWFJ6K3FF9G04z1Ntq9SigLMjt.jpg",
+        "released": "2026-03-24"
+      },
+      {
+        "id": "tt31049299",
+        "title": "Animals",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+        "released": "2026-10-08"
+      },
+      {
+        "id": "tt39444813",
+        "title": "Lainey Wilson: Keepin' Country Cool",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/axIiOZ0yVD258CTpbw7mTF9h6Ph.jpg",
+        "released": "2026-04-22"
+      },
+      {
+        "id": "tt39150120",
+        "title": "The AI Doc: Or How I Became an Apocaloptimist",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+        "released": "2026-01-27"
+      },
+      {
+        "id": "tt32547691",
+        "title": "Pressure",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+        "released": "2026-05-28"
+      },
+      {
+        "id": "tt39239818",
+        "title": "Haiku",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7kdhwEauV07gbHXdlBtVp6AhqZk.jpg",
+        "released": "2026-10-23"
+      },
+      {
+        "id": "tt33538438",
+        "title": "Maa Behen",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/EgZ6zjG0NAy04Bueb6dF1Zxg4X.jpg",
+        "released": "2026-06-04"
+      },
+      {
+        "id": "tt35064672",
+        "title": "Cocktail 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oIQmtByV1LtEQSwM4EpdLTyoSlM.jpg",
+        "released": "2026-06-19"
+      },
+      {
+        "id": "tt41617470",
+        "title": "Desire",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3bEqHqeaQlFykaLQ7N4gDkIvL5w.jpg",
+        "released": "2026-04-19"
+      },
+      {
+        "id": "tt38109660",
+        "title": "Golden Kamuy -The Abashiri Prison Raid-",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a9W2203QLRqBT3a6EVDECc8g9Y2.jpg",
+        "released": "2026-03-13"
+      },
+      {
+        "id": "tt39390582",
+        "title": "Hanuman Ansh",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/as2Y3zGUa2IUS3uAx2sh6Ano3es.jpg",
+        "released": "2026-08-07"
+      },
+      {
+        "id": "tt39107065",
+        "title": "My Crazy Feminist Girlfriend",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wifnHZrBBmCdV3qlnFNQVoOV2su.jpg",
+        "released": "2026-12-03"
       },
       {
         "id": "tt33714084",
@@ -477,64 +471,16 @@
         "released": "2026-03-09"
       },
       {
-        "id": "tt49317723",
-        "title": "Hot Wheels Let's Race: Attack of the T-Rex",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iIc0OkYnf06kv5Zp0IYVwuvffgh.jpg",
-        "released": "2026-10-20"
-      },
-      {
-        "id": "tt34966036",
-        "title": "Free Leonard Peltier",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/76TemyRRwyBfzHxrR9yxj83DMyv.jpg",
-        "released": "2025-01-27"
-      },
-      {
-        "id": "tt43604367",
-        "title": "RADWIMPS 20th Anniversary Live Tour",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1ua8q6So5Ch6ya4TImmjO6UeKAM.jpg",
-        "released": "2026-06-19"
-      },
-      {
-        "id": "tt40706406",
-        "title": "The Hollywood Rabbi",
-        "thumbnail": "https://images.justwatch.com/poster/355345073/s332/img",
-        "released": "2026-04-14"
-      },
-      {
-        "id": "tt37961742",
-        "title": "Mexico 86",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dj4MbmBrZXzNQpxsLBIxKohRp9b.jpg",
-        "released": "2026-05-21"
-      },
-      {
-        "id": "tt29540862",
-        "title": "Bhooth Bangla",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ArIS4vwUxdhm3j7tsTHmffdfU8W.jpg",
-        "released": "2026-04-16"
-      },
-      {
-        "id": "tt36834010",
-        "title": "Gail Daughtry and the Celebrity Sex Pass",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/98T4bnMjJs71WOVZoeY8edZhfgZ.jpg",
-        "released": "2026-01-25"
+        "id": "tt36823912",
+        "title": "The Child",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/y3oxSIOM8NJulwUITCMP1P3GnIs.jpg",
+        "released": "2026-11-13"
       },
       {
         "id": "tt47658621",
         "title": "Michael Che: Shot in Minnesota",
         "thumbnail": "https://image.tmdb.org/t/p/w500/1DbNbV9zWT29yAUr45qSbCGCtFz.jpg",
         "released": "2026-10-13"
-      },
-      {
-        "id": "tt37041335",
-        "title": "Nando Between Two Worlds - A Sintonia Film",
-        "thumbnail": "https://images.justwatch.com/poster/347466915/s332/img",
-        "released": "2026-01-01"
-      },
-      {
-        "id": "tt45922240",
-        "title": "Barbie in the Nutcracker",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/suSGUJNCgdVVjCXcJBDtjKxWTlg.jpg",
-        "released": "2026-10-31"
       },
       {
         "id": "tt38352000",
@@ -549,22 +495,10 @@
         "released": "2026-09-17"
       },
       {
-        "id": "tt37042085",
-        "title": "Elize: Shadows of a Woman",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/l3wevYWTpiZSUEM5B0Q8c21ALAD.jpg",
-        "released": "2026-07-22"
-      },
-      {
         "id": "tt38641690",
         "title": "Jared Freid: The Family Plan",
         "thumbnail": "https://image.tmdb.org/t/p/w500/pbkEx1zKRsffOhg3Gfqv7cGkVgJ.jpg",
         "released": "2026-09-01"
-      },
-      {
-        "id": "tt27411060",
-        "title": "Suzzanna: Witchcraft",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4DeSEKQqraTR10zYAkbQuRazagF.jpg",
-        "released": "2026-03-15"
       },
       {
         "id": "tt43616650",
@@ -573,70 +507,10 @@
         "released": "2026-07-07"
       },
       {
-        "id": "tt36472392",
-        "title": "Chatha Pacha: The Ring of Rowdies",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wYXy20uC7aW7ArJJDRWR5E8dDL1.jpg",
-        "released": "2026-01-22"
-      },
-      {
         "id": "tt36619926",
         "title": "Heartstopper Forever",
         "thumbnail": "https://image.tmdb.org/t/p/w500/msN87xAXVdHjIcL2aijzY08rOqO.jpg",
         "released": "2026-07-14"
-      },
-      {
-        "id": "tt32150360",
-        "title": "Color Book",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wQEVvXJpJL5ixw63Ir4ESbx9RYW.jpg",
-        "released": "2024-06-08"
-      },
-      {
-        "id": "tt38999812",
-        "title": "The Birthday​ Gift​",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jqGFILLsEDwsLteNDQextojsYFV.jpg",
-        "released": "2026-10-30"
-      },
-      {
-        "id": "tt29552248",
-        "title": "Swapped",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
-        "released": "2026-04-26"
-      },
-      {
-        "id": "tt32278481",
-        "title": "Enola Holmes 3",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
-        "released": "2026-06-30"
-      },
-      {
-        "id": "tt50107649",
-        "title": "Dilwali Diwali",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cV31QO65DA6mk4Hd6S7QncVq85T.jpg",
-        "released": "2026-11-05"
-      },
-      {
-        "id": "tt37931873",
-        "title": "Gintama the Movie 2026: Yoshiwara in Flames",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ih3mFlEZzsN9uQT7P4Zvaq4GkSm.jpg",
-        "released": "2026-02-13"
-      },
-      {
-        "id": "tt36580119",
-        "title": "The President's Cake",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uSrozVUxIUaer6FIUHHFtOdbqj8.jpg",
-        "released": "2025-05-16"
-      },
-      {
-        "id": "tt37267166",
-        "title": "The Hunchback, Soul of Paris",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
-        "released": "2026-11-27"
-      },
-      {
-        "id": "tt16431404",
-        "title": "Apex",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
-        "released": "2026-04-23"
       },
       {
         "id": "tt39750720",
@@ -645,40 +519,10 @@
         "released": "2026-08-20"
       },
       {
-        "id": "tt30768979",
-        "title": "Aadarsha Kutumbam House No: 47 - AK47",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
-        "released": "2026-10-30"
-      },
-      {
-        "id": "tt39538786",
-        "title": "Sniper: No Nation",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tUmARo0TZEK1EaSuS6dU35FhDyU.jpg",
-        "released": "2026-03-13"
-      },
-      {
-        "id": "tt38984184",
-        "title": "418",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
-        "released": "2026-10-22"
-      },
-      {
         "id": "tt41801288",
         "title": "Untold UK: Vinnie Jones",
         "thumbnail": "https://image.tmdb.org/t/p/w500/AilC78z0a3wg0mBpBpurqjWCTxZ.jpg",
         "released": "2026-05-26"
-      },
-      {
-        "id": "tt39370887",
-        "title": "Me Before Me",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oFMbldhgyFsaMK3tiycccFyKksQ.jpg",
-        "released": "2026-07-11"
-      },
-      {
-        "id": "tt36876775",
-        "title": "Husbands in Action",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ciLsGoyr0B8demTLDbLJmEUOHI5.jpg",
-        "released": "2026-06-15"
       },
       {
         "id": "tt45584335",
@@ -687,10 +531,40 @@
         "released": "2026-09-29"
       },
       {
-        "id": "tt37511036",
-        "title": "The Furious: Pertaruhan Maruah",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vbWGR2d7tojUgXyTRExB8UXDV2u.jpg",
-        "released": "2026-05-19"
+        "id": "tt27411060",
+        "title": "Suzzanna: Witchcraft",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4DeSEKQqraTR10zYAkbQuRazagF.jpg",
+        "released": "2026-03-15"
+      },
+      {
+        "id": "tt29540862",
+        "title": "Bhooth Bangla",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ArIS4vwUxdhm3j7tsTHmffdfU8W.jpg",
+        "released": "2026-04-16"
+      },
+      {
+        "id": "tt40706406",
+        "title": "The Hollywood Rabbi",
+        "thumbnail": "https://images.justwatch.com/poster/355345073/s332/img",
+        "released": "2026-04-14"
+      },
+      {
+        "id": "tt37041335",
+        "title": "Nando Between Two Worlds - A Sintonia Film",
+        "thumbnail": "https://images.justwatch.com/poster/347466915/s332/img",
+        "released": "2026-01-01"
+      },
+      {
+        "id": "tt49317723",
+        "title": "Hot Wheels Let's Race: Attack of the T-Rex",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iIc0OkYnf06kv5Zp0IYVwuvffgh.jpg",
+        "released": "2026-10-20"
+      },
+      {
+        "id": "tt36876775",
+        "title": "Husbands in Action",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ciLsGoyr0B8demTLDbLJmEUOHI5.jpg",
+        "released": "2026-06-15"
       },
       {
         "id": "tt27673536",
@@ -699,16 +573,34 @@
         "released": "2026-01-30"
       },
       {
+        "id": "tt43604367",
+        "title": "RADWIMPS 20th Anniversary Live Tour",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1ua8q6So5Ch6ya4TImmjO6UeKAM.jpg",
+        "released": "2026-06-19"
+      },
+      {
+        "id": "tt36472392",
+        "title": "Chatha Pacha: The Ring of Rowdies",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wYXy20uC7aW7ArJJDRWR5E8dDL1.jpg",
+        "released": "2026-01-22"
+      },
+      {
         "id": "tt40898187",
         "title": "The Roast of Kevin Hart",
         "thumbnail": "https://image.tmdb.org/t/p/w500/wRPgZUWMZ8fFszfduEPdKa4Mmwm.jpg",
         "released": "2026-05-10"
       },
       {
-        "id": "tt40553620",
-        "title": "Midnight Girls",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/fWVve8IToTcD2mL3KHXFfMqfpm3.jpg",
-        "released": "2026-04-29"
+        "id": "tt38999812",
+        "title": "The Birthday​ Gift​",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jqGFILLsEDwsLteNDQextojsYFV.jpg",
+        "released": "2026-10-30"
+      },
+      {
+        "id": "tt34442799",
+        "title": "Oru Durooha Saahacharyathil",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rsMHfc75OJmdRYKsgJlALDVyMGz.jpg",
+        "released": "2026-04-15"
       },
       {
         "id": "tt31226272",
@@ -717,34 +609,16 @@
         "released": "2026-02-20"
       },
       {
-        "id": "tt38681832",
-        "title": "Colors of Evil: Black",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/reeKdj7BSznr7wSGzAtIMrPFgKo.jpg",
-        "released": "2026-06-10"
+        "id": "tt45922240",
+        "title": "Barbie in the Nutcracker",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/suSGUJNCgdVVjCXcJBDtjKxWTlg.jpg",
+        "released": "2026-10-31"
       },
       {
-        "id": "tt33100314",
-        "title": "Remarkably Bright Creatures",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
-        "released": "2026-05-07"
-      },
-      {
-        "id": "tt32915652",
-        "title": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6YkVpc9Dn1L2FHNlLOybpSKeGc7.jpg",
-        "released": "2026-01-30"
-      },
-      {
-        "id": "tt50986427",
-        "title": "Marcos: Another World Is Possible",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
-        "released": "2026-10-18"
-      },
-      {
-        "id": "tt34442799",
-        "title": "Oru Durooha Saahacharyathil",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rsMHfc75OJmdRYKsgJlALDVyMGz.jpg",
-        "released": "2026-04-15"
+        "id": "tt39538786",
+        "title": "Sniper: No Nation",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tUmARo0TZEK1EaSuS6dU35FhDyU.jpg",
+        "released": "2026-03-13"
       },
       {
         "id": "tt40618609",
@@ -765,6 +639,132 @@
         "released": "2026-01-06"
       },
       {
+        "id": "tt16431404",
+        "title": "Apex",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
+        "released": "2026-04-23"
+      },
+      {
+        "id": "tt37511036",
+        "title": "The Furious: Pertaruhan Maruah",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vbWGR2d7tojUgXyTRExB8UXDV2u.jpg",
+        "released": "2026-05-19"
+      },
+      {
+        "id": "tt37961742",
+        "title": "Mexico 86",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dj4MbmBrZXzNQpxsLBIxKohRp9b.jpg",
+        "released": "2026-05-21"
+      },
+      {
+        "id": "tt37931873",
+        "title": "Gintama the Movie 2026: Yoshiwara in Flames",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ih3mFlEZzsN9uQT7P4Zvaq4GkSm.jpg",
+        "released": "2026-02-13"
+      },
+      {
+        "id": "tt38984184",
+        "title": "418",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oaZFZQtqQFQOdSoaZanDeNQZc25.jpg",
+        "released": "2026-10-22"
+      },
+      {
+        "id": "tt50107649",
+        "title": "Dilwali Diwali",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cV31QO65DA6mk4Hd6S7QncVq85T.jpg",
+        "released": "2026-11-05"
+      },
+      {
+        "id": "tt38681832",
+        "title": "Colors of Evil: Black",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/reeKdj7BSznr7wSGzAtIMrPFgKo.jpg",
+        "released": "2026-06-10"
+      },
+      {
+        "id": "tt36580119",
+        "title": "The President's Cake",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uSrozVUxIUaer6FIUHHFtOdbqj8.jpg",
+        "released": "2025-05-16"
+      },
+      {
+        "id": "tt32278481",
+        "title": "Enola Holmes 3",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+        "released": "2026-06-30"
+      },
+      {
+        "id": "tt37042085",
+        "title": "Elize: Shadows of a Woman",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/l3wevYWTpiZSUEM5B0Q8c21ALAD.jpg",
+        "released": "2026-07-22"
+      },
+      {
+        "id": "tt37267166",
+        "title": "The Hunchback, Soul of Paris",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+        "released": "2026-11-27"
+      },
+      {
+        "id": "tt40553620",
+        "title": "Midnight Girls",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fWVve8IToTcD2mL3KHXFfMqfpm3.jpg",
+        "released": "2026-04-29"
+      },
+      {
+        "id": "tt34966036",
+        "title": "Free Leonard Peltier",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/76TemyRRwyBfzHxrR9yxj83DMyv.jpg",
+        "released": "2025-01-27"
+      },
+      {
+        "id": "tt32150360",
+        "title": "Color Book",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wQEVvXJpJL5ixw63Ir4ESbx9RYW.jpg",
+        "released": "2024-06-08"
+      },
+      {
+        "id": "tt30768979",
+        "title": "Aadarsha Kutumbam House No: 47 - AK47",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uOo2T5pZmW4APO6o95yLycvTonU.jpg",
+        "released": "2026-10-30"
+      },
+      {
+        "id": "tt50986427",
+        "title": "Marcos: Another World Is Possible",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wQwddwtn6aucQbqnkgOyb1mWsxG.jpg",
+        "released": "2026-10-18"
+      },
+      {
+        "id": "tt36834010",
+        "title": "Gail Daughtry and the Celebrity Sex Pass",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/98T4bnMjJs71WOVZoeY8edZhfgZ.jpg",
+        "released": "2026-01-25"
+      },
+      {
+        "id": "tt29552248",
+        "title": "Swapped",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+        "released": "2026-04-26"
+      },
+      {
+        "id": "tt33100314",
+        "title": "Remarkably Bright Creatures",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9HcEqn3D4J6b2Z0jK54id9nA0fr.jpg",
+        "released": "2026-05-07"
+      },
+      {
+        "id": "tt32915652",
+        "title": "MOBILE SUIT GUNDAM HATHAWAY The Sorcery of Nymph Circe",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6YkVpc9Dn1L2FHNlLOybpSKeGc7.jpg",
+        "released": "2026-01-30"
+      },
+      {
+        "id": "tt39370887",
+        "title": "Me Before Me",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oFMbldhgyFsaMK3tiycccFyKksQ.jpg",
+        "released": "2026-07-11"
+      },
+      {
         "id": "tt32245870",
         "title": "Happy Patel: Khatarnak Jasoos",
         "thumbnail": "https://image.tmdb.org/t/p/w500/vsCkxiY2c26C6y4RyTVkpdXIfCW.jpg",
@@ -783,136 +783,10 @@
         "released": "2026-08-19"
       },
       {
-        "id": "tt33083471",
-        "title": "Funky",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iICU2CBNat7q9tm88SzrUFwR1hA.jpg",
-        "released": "2026-02-13"
-      },
-      {
-        "id": "tt38123566",
-        "title": "With Love",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mKVSozOhy9to5AFfIX1tsDDFrFK.jpg",
-        "released": "2026-02-03"
-      },
-      {
-        "id": "tt37458495",
-        "title": "Gatta Kusthi 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5U8MWIk9XZ60NALyOTpyX7vXIR7.jpg",
-        "released": "2026-07-03"
-      },
-      {
-        "id": "tt36451817",
-        "title": "Raakaasa",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sXwVJJMIPB4duU1mWbagt5ikUtq.jpg",
-        "released": "2026-04-03"
-      },
-      {
         "id": "tt37172278",
         "title": "Noah Kahan: Out of Body",
         "thumbnail": "https://image.tmdb.org/t/p/w500/8VtZAonOgK8hae7FwOZCSg7XmCu.jpg",
         "released": "2026-03-16"
-      },
-      {
-        "id": "tt33508491",
-        "title": "The Singers",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/a6wheh1243vceZ7Dqb0knYmKqaj.jpg",
-        "released": "2025-03-08"
-      },
-      {
-        "id": "tt37539162",
-        "title": "Call Me Mother",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kMc1VvhyRdK9w43jaurzfxmnH4x.jpg",
-        "released": "2025-12-25"
-      },
-      {
-        "id": "tt39345599",
-        "title": "The Plastic Detox",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1FuExEaXy9ejGGm6VHCdirvk6zg.jpg",
-        "released": "2026-03-16"
-      },
-      {
-        "id": "tt37800570",
-        "title": "Street Flow 3",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vl50ruzFWxrbK4zFz0ySjC3TdyK.jpg",
-        "released": "2026-03-04"
-      },
-      {
-        "id": "tt46068179",
-        "title": "Mike Tyson: Return of the Mike",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
-        "released": "2026-11-03"
-      },
-      {
-        "id": "tt40792117",
-        "title": "The Crash",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
-        "released": "2026-05-14"
-      },
-      {
-        "id": "tt42654471",
-        "title": "Stamptown",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2ZPVi4ThvB3EhAKCYUMQTLTzEbf.jpg",
-        "released": "2026-08-25"
-      },
-      {
-        "id": "tt37982738",
-        "title": "Love You So Bad",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/h2VnqqAbO290tQ6QkynsHhgerjC.jpg",
-        "released": "2025-12-25"
-      },
-      {
-        "id": "tt39108319",
-        "title": "Irumudi",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
-        "released": "2026-08-20"
-      },
-      {
-        "id": "tt31828554",
-        "title": "Je m'appelle Agneta",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nrwtoBNGgbFz3iiCx43TLHoBBPq.jpg",
-        "released": "2026-04-28"
-      },
-      {
-        "id": "tt43619305",
-        "title": "A Toxic Love Story",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
-        "released": "2026-07-22"
-      },
-      {
-        "id": "tt5072334",
-        "title": "Inside the Trustor Scandal",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/fxUQUbjqihbfTDMKGdUsVGbw01g.jpg",
-        "released": "2026-08-05"
-      },
-      {
-        "id": "tt39631280",
-        "title": "Gajab Raat",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
-        "released": "2026-10-23"
-      },
-      {
-        "id": "tt37333137",
-        "title": "Main Vaapas Aaunga",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
-        "released": "2026-06-10"
-      },
-      {
-        "id": "tt41111628",
-        "title": "The Truthers",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ltuAheARdaUHbaS8lX1ZPrNOXe5.jpg",
-        "released": "2026-07-24"
-      },
-      {
-        "id": "tt38128726",
-        "title": "Stop! That! Train!",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/w90dGS6D2lVO4aO5rdQ8QECrUGY.jpg",
-        "released": "2026-05-18"
-      },
-      {
-        "id": "tt34682220",
-        "title": "Strangers in the Park",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/b09A92ZuTH5RRIdIeM16kXIgl8M.jpg",
-        "released": "2026-02-19"
       },
       {
         "id": "tt43589879",
@@ -921,82 +795,16 @@
         "released": "2026-01-01"
       },
       {
-        "id": "tt44822485",
-        "title": "Norm: The Tale of Norm Macdonald",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
-        "released": "2026-10-16"
+        "id": "tt39631280",
+        "title": "Gajab Raat",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
+        "released": "2026-10-23"
       },
       {
-        "id": "tt41592024",
-        "title": "Trevor Noah: Joy in the Trenches",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
-        "released": "2026-04-13"
-      },
-      {
-        "id": "tt51547822",
-        "title": "Chiara Ferragni: Front Facing",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9RBmF9jjnnB33m2znLfYaAM6Qwc.jpg",
-        "released": "2026-11-23"
-      },
-      {
-        "id": "tt38213251",
-        "title": "Heartland",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
-        "released": "2026-11-13"
-      },
-      {
-        "id": "tt10375624",
-        "title": "Voicemails for Isabelle",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-        "released": "2026-06-18"
-      },
-      {
-        "id": "tt47421307",
-        "title": "SI Yugandhar",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sCEjv2ujQeFTGJrXbZ25o3IbElg.jpg",
-        "released": "2026-10-02"
-      },
-      {
-        "id": "tt41973417",
-        "title": "KillTonyMania",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kpIrnIzKE3DfSVEGGc71kWFiKx8.jpg",
-        "released": "2026-04-20"
-      },
-      {
-        "id": "tt52219324",
-        "title": "Jagun Jagun 2 (War of Warriors)",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-        "released": "2026-12-04"
-      },
-      {
-        "id": "tt37287335",
-        "title": "Obsession",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-        "released": "2025-09-06"
-      },
-      {
-        "id": "tt43714255",
-        "title": "Saving Cherry",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
-        "released": "2026-09-02"
-      },
-      {
-        "id": "tt41971399",
-        "title": "Romanchakam",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/p8NASLkwMuWJMzncvNViscP6hgj.jpg",
-        "released": "2026-09-02"
-      },
-      {
-        "id": "tt43595399",
-        "title": "Shipwrecked: Nightmare at Sea",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/z9z9e5HgOTPuFVIVhxnHnbk89U2.jpg",
-        "released": "2026-07-10"
-      },
-      {
-        "id": "tt50245863",
-        "title": "Instadocs: Jane Doe v. Cornell",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7lSCZqdOhjsCI1BqZMUr8eNOOl5.jpg",
-        "released": "2026-10-29"
+        "id": "tt43619305",
+        "title": "A Toxic Love Story",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9CmyFXKqQRVbGGxyJE6kp7fhrHa.jpg",
+        "released": "2026-07-22"
       },
       {
         "id": "tt44177471",
@@ -1011,34 +819,202 @@
         "released": "2026-04-20"
       },
       {
+        "id": "tt40792117",
+        "title": "The Crash",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+        "released": "2026-05-14"
+      },
+      {
+        "id": "tt44822485",
+        "title": "Norm: The Tale of Norm Macdonald",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
+        "released": "2026-10-16"
+      },
+      {
+        "id": "tt41592024",
+        "title": "Trevor Noah: Joy in the Trenches",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nGbo6kZLHwcyBJOgr5b36OvBPPe.jpg",
+        "released": "2026-04-13"
+      },
+      {
+        "id": "tt50245863",
+        "title": "Instadocs: Jane Doe v. Cornell",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7lSCZqdOhjsCI1BqZMUr8eNOOl5.jpg",
+        "released": "2026-10-29"
+      },
+      {
+        "id": "tt42654471",
+        "title": "Stamptown",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2ZPVi4ThvB3EhAKCYUMQTLTzEbf.jpg",
+        "released": "2026-08-25"
+      },
+      {
+        "id": "tt39345599",
+        "title": "The Plastic Detox",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1FuExEaXy9ejGGm6VHCdirvk6zg.jpg",
+        "released": "2026-03-16"
+      },
+      {
+        "id": "tt41973417",
+        "title": "KillTonyMania",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kpIrnIzKE3DfSVEGGc71kWFiKx8.jpg",
+        "released": "2026-04-20"
+      },
+      {
+        "id": "tt46068179",
+        "title": "Mike Tyson: Return of the Mike",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uaeL5BLgmGhIZXfViBsLSnvYB4i.jpg",
+        "released": "2026-11-03"
+      },
+      {
+        "id": "tt38123566",
+        "title": "With Love",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mKVSozOhy9to5AFfIX1tsDDFrFK.jpg",
+        "released": "2026-02-03"
+      },
+      {
+        "id": "tt33083471",
+        "title": "Funky",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iICU2CBNat7q9tm88SzrUFwR1hA.jpg",
+        "released": "2026-02-13"
+      },
+      {
+        "id": "tt34682220",
+        "title": "Strangers in the Park",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b09A92ZuTH5RRIdIeM16kXIgl8M.jpg",
+        "released": "2026-02-19"
+      },
+      {
+        "id": "tt31828554",
+        "title": "Je m'appelle Agneta",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nrwtoBNGgbFz3iiCx43TLHoBBPq.jpg",
+        "released": "2026-04-28"
+      },
+      {
+        "id": "tt37982738",
+        "title": "Love You So Bad",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/h2VnqqAbO290tQ6QkynsHhgerjC.jpg",
+        "released": "2025-12-25"
+      },
+      {
+        "id": "tt37539162",
+        "title": "Call Me Mother",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kMc1VvhyRdK9w43jaurzfxmnH4x.jpg",
+        "released": "2025-12-25"
+      },
+      {
+        "id": "tt33508491",
+        "title": "The Singers",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a6wheh1243vceZ7Dqb0knYmKqaj.jpg",
+        "released": "2025-03-08"
+      },
+      {
+        "id": "tt36451817",
+        "title": "Raakaasa",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sXwVJJMIPB4duU1mWbagt5ikUtq.jpg",
+        "released": "2026-04-03"
+      },
+      {
+        "id": "tt47421307",
+        "title": "SI Yugandhar",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sCEjv2ujQeFTGJrXbZ25o3IbElg.jpg",
+        "released": "2026-10-02"
+      },
+      {
+        "id": "tt37800570",
+        "title": "Street Flow 3",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vl50ruzFWxrbK4zFz0ySjC3TdyK.jpg",
+        "released": "2026-03-04"
+      },
+      {
+        "id": "tt41971399",
+        "title": "Romanchakam",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p8NASLkwMuWJMzncvNViscP6hgj.jpg",
+        "released": "2026-09-02"
+      },
+      {
+        "id": "tt43714255",
+        "title": "Saving Cherry",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k4aWME5kKV3jwUBVj53Zi01zfLs.jpg",
+        "released": "2026-09-02"
+      },
+      {
+        "id": "tt43595399",
+        "title": "Shipwrecked: Nightmare at Sea",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/z9z9e5HgOTPuFVIVhxnHnbk89U2.jpg",
+        "released": "2026-07-10"
+      },
+      {
+        "id": "tt38213251",
+        "title": "Heartland",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
+        "released": "2026-11-13"
+      },
+      {
+        "id": "tt51547822",
+        "title": "Chiara Ferragni: Front Facing",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9RBmF9jjnnB33m2znLfYaAM6Qwc.jpg",
+        "released": "2026-11-23"
+      },
+      {
+        "id": "tt10375624",
+        "title": "Voicemails for Isabelle",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+        "released": "2026-06-18"
+      },
+      {
+        "id": "tt41111628",
+        "title": "The Truthers",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ltuAheARdaUHbaS8lX1ZPrNOXe5.jpg",
+        "released": "2026-07-24"
+      },
+      {
+        "id": "tt37333137",
+        "title": "Main Vaapas Aaunga",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wHTNsZxvlfRAndc52hGlbdCUXKS.jpg",
+        "released": "2026-06-10"
+      },
+      {
+        "id": "tt38128726",
+        "title": "Stop! That! Train!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w90dGS6D2lVO4aO5rdQ8QECrUGY.jpg",
+        "released": "2026-05-18"
+      },
+      {
+        "id": "tt39108319",
+        "title": "Irumudi",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dVFtTKMWW1aq7aWq30wjwOP6W3J.jpg",
+        "released": "2026-08-20"
+      },
+      {
+        "id": "tt52219324",
+        "title": "Jagun Jagun 2 (War of Warriors)",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+        "released": "2026-12-04"
+      },
+      {
+        "id": "tt5072334",
+        "title": "Inside the Trustor Scandal",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fxUQUbjqihbfTDMKGdUsVGbw01g.jpg",
+        "released": "2026-08-05"
+      },
+      {
+        "id": "tt37287335",
+        "title": "Obsession",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+        "released": "2025-09-06"
+      },
+      {
+        "id": "tt37458495",
+        "title": "Gatta Kusthi 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5U8MWIk9XZ60NALyOTpyX7vXIR7.jpg",
+        "released": "2026-07-03"
+      },
+      {
         "id": "tt39052963",
         "title": "Jo Koy: Blue in the Face",
         "thumbnail": "https://image.tmdb.org/t/p/w500/ex8xdDlmo0HWv716Ml5DDMwTkAt.jpg",
         "released": "2026-09-15"
-      },
-      {
-        "id": "tt43617119",
-        "title": "Love in Slow Motion",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/j19wB0UM0ZQ1D3fmJTB4tC1wFOw.jpg",
-        "released": "2026-07-23"
-      },
-      {
-        "id": "tt35712605",
-        "title": "G.D.N",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aAbvbKbNU6YyYDZ5ntSQcOygliw.jpg",
-        "released": "2026-08-07"
-      },
-      {
-        "id": "tt37737315",
-        "title": "29",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aQZ4OxzaYTN7cRN7fALi9BhPucp.jpg",
-        "released": "2026-05-08"
-      },
-      {
-        "id": "tt43698006",
-        "title": "Kelsey Cook: Happy Hour",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rbvVm5OPzWGypYJzFMylMJ0wMWG.jpg",
-        "released": "2026-08-18"
       },
       {
         "id": "tt16478058",
@@ -1047,70 +1023,10 @@
         "released": "2026-09-18"
       },
       {
-        "id": "tt39314348",
-        "title": "A Gorilla Story: Told by David Attenborough",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5X6VyjG0YYMbJu94l6xEY2YQvss.jpg",
-        "released": "2026-04-16"
-      },
-      {
-        "id": "tt39182439",
-        "title": "Con City",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pJ4UwvLpek1jK8d540Ho8xI08iL.jpg",
-        "released": "2026-06-26"
-      },
-      {
-        "id": "tt37971394",
-        "title": "Blast",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/lpsUpXieodUhN6DlK9ZDnjkysLk.jpg",
-        "released": "2026-05-28"
-      },
-      {
-        "id": "tt39578533",
-        "title": "BTS THE COMEBACK LIVE | ARIRANG",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tztql23n2UCoM76KyCSKoZxVUL1.jpg",
-        "released": "2026-03-21"
-      },
-      {
-        "id": "tt32606470",
-        "title": "Humint",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/82bX2GK4PhaJQtfkTnfmd2P7erG.jpg",
-        "released": "2026-02-11"
-      },
-      {
-        "id": "tt39458763",
-        "title": "Deaw Still Alive",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/FEnl9oWLFmkBe0H5hNzYCENCy6.jpg",
-        "released": "2026-01-28"
-      },
-      {
         "id": "tt15574124",
         "title": "Peaky Blinders: The Immortal Man",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gRMalasZEzsZi4w2VFuYusfSfqf.jpg",
         "released": "2026-03-02"
-      },
-      {
-        "id": "tt38693888",
-        "title": "Youth",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/odMKGyeC2rGuvr3Yy7S8txD0sFx.jpg",
-        "released": "2026-03-19"
-      },
-      {
-        "id": "tt43339083",
-        "title": "Tony Hinchcliffe: Man of the People",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/btK2kz5XgoMdvJfOw2axKj4P5ja.jpg",
-        "released": "2026-06-09"
-      },
-      {
-        "id": "tt36187149",
-        "title": "Masthishka Maranam",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vJrDoDEJzx6jF71dvocT3bgCzFB.jpg",
-        "released": "2026-02-27"
-      },
-      {
-        "id": "tt32161542",
-        "title": "Mrithyunjay",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/i3UOdLcukeGvG6jFah3moegzCPw.jpg",
-        "released": "2026-03-06"
       },
       {
         "id": "tt39749953",
@@ -1119,34 +1035,22 @@
         "released": "2026-07-20"
       },
       {
-        "id": "tt36933778",
-        "title": "Sheng Wang: Purple",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6BKDUcNi9blIZDXRaHZAL7OkwP1.jpg",
-        "released": "2026-04-07"
+        "id": "tt44942157",
+        "title": "Instadocs: The Decoy Plane",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uItPhP1Joq94T8BYCqQbIyZ73kE.jpg",
+        "released": "2026-09-04"
       },
       {
-        "id": "tt36304003",
-        "title": "72 HOURS",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
-        "released": "2026-07-20"
+        "id": "tt36187149",
+        "title": "Masthishka Maranam",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vJrDoDEJzx6jF71dvocT3bgCzFB.jpg",
+        "released": "2026-02-27"
       },
       {
-        "id": "tt34459219",
-        "title": "The Breadwinner",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4apG9Xk6HQvV48JKEjSUeiebju7.jpg",
-        "released": "2026-05-29"
-      },
-      {
-        "id": "tt33440748",
-        "title": "Per Aspera Ad Astra",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cuNGOSr0oSuBm0uAa28516Iw3Bw.jpg",
-        "released": "2026-02-17"
-      },
-      {
-        "id": "tt42262473",
-        "title": "Modha Rathri",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
-        "released": "2026-08-21"
+        "id": "tt43617119",
+        "title": "Love in Slow Motion",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/j19wB0UM0ZQ1D3fmJTB4tC1wFOw.jpg",
+        "released": "2026-07-23"
       },
       {
         "id": "tt39632269",
@@ -1155,52 +1059,46 @@
         "released": "2026-07-10"
       },
       {
-        "id": "tt31841170",
-        "title": "Don't Trouble the Trouble",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/lxgQu74WalgmhWnSEqweyYj8fnc.jpg",
-        "released": "2026-10-02"
-      },
-      {
-        "id": "tt32474264",
-        "title": "Korean Kanakaraju",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vUEb8v8W5ANRXhydogbmjXfRfni.jpg",
-        "released": "2026-08-06"
-      },
-      {
-        "id": "tt23865918",
-        "title": "Peddi",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vPWDScBQcgtuCMBWuSut0aYeDAT.jpg",
-        "released": "2026-06-03"
-      },
-      {
-        "id": "tt37895011",
-        "title": "Rao Bahadur",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9hzKAJImKEHBz0vnF5EazPMA8D4.jpg",
-        "released": "2026-07-02"
-      },
-      {
-        "id": "tt28769460",
-        "title": "Nukkad Naatak",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ouT4jOENHVyQ1tvrVK78CP9CBoq.jpg",
-        "released": "2024-12-05"
-      },
-      {
-        "id": "tt28334938",
-        "title": "Clika",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg",
-        "released": "2026-01-22"
-      },
-      {
         "id": "tt43729889",
         "title": "Storm on Sesame Street",
         "thumbnail": "https://image.tmdb.org/t/p/w500/okvOQKSkMKmGt9LRV4eJ7ejikQv.jpg",
         "released": "2026-08-03"
       },
       {
-        "id": "tt44942157",
-        "title": "Instadocs: The Decoy Plane",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uItPhP1Joq94T8BYCqQbIyZ73kE.jpg",
-        "released": "2026-09-04"
+        "id": "tt35712605",
+        "title": "G.D.N",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aAbvbKbNU6YyYDZ5ntSQcOygliw.jpg",
+        "released": "2026-08-07"
+      },
+      {
+        "id": "tt39458763",
+        "title": "Deaw Still Alive",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/FEnl9oWLFmkBe0H5hNzYCENCy6.jpg",
+        "released": "2026-01-28"
+      },
+      {
+        "id": "tt42262473",
+        "title": "Modha Rathri",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3VuNFeniljhEe9MDW12MnDbETgH.jpg",
+        "released": "2026-08-21"
+      },
+      {
+        "id": "tt43339083",
+        "title": "Tony Hinchcliffe: Man of the People",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/btK2kz5XgoMdvJfOw2axKj4P5ja.jpg",
+        "released": "2026-06-09"
+      },
+      {
+        "id": "tt33440748",
+        "title": "Per Aspera Ad Astra",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cuNGOSr0oSuBm0uAa28516Iw3Bw.jpg",
+        "released": "2026-02-17"
+      },
+      {
+        "id": "tt43698006",
+        "title": "Kelsey Cook: Happy Hour",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rbvVm5OPzWGypYJzFMylMJ0wMWG.jpg",
+        "released": "2026-08-18"
       },
       {
         "id": "tt39385949",
@@ -1209,10 +1107,112 @@
         "released": "2026-07-08"
       },
       {
-        "id": "tt37458112",
-        "title": "Kara",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uIrFdMWlJFdc1jPBP9bxeaISCDj.jpg",
-        "released": "2026-04-30"
+        "id": "tt37024319",
+        "title": "The Bus: A French Football Mutiny",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vLYxo8SDMLfroqT3fMVnbvddXRF.jpg",
+        "released": "2026-05-13"
+      },
+      {
+        "id": "tt37895011",
+        "title": "Rao Bahadur",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9hzKAJImKEHBz0vnF5EazPMA8D4.jpg",
+        "released": "2026-07-02"
+      },
+      {
+        "id": "tt39578533",
+        "title": "BTS THE COMEBACK LIVE | ARIRANG",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tztql23n2UCoM76KyCSKoZxVUL1.jpg",
+        "released": "2026-03-21"
+      },
+      {
+        "id": "tt36933778",
+        "title": "Sheng Wang: Purple",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6BKDUcNi9blIZDXRaHZAL7OkwP1.jpg",
+        "released": "2026-04-07"
+      },
+      {
+        "id": "tt23865918",
+        "title": "Peddi",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vPWDScBQcgtuCMBWuSut0aYeDAT.jpg",
+        "released": "2026-06-03"
+      },
+      {
+        "id": "tt31841170",
+        "title": "Don't Trouble the Trouble",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lxgQu74WalgmhWnSEqweyYj8fnc.jpg",
+        "released": "2026-10-02"
+      },
+      {
+        "id": "tt32606470",
+        "title": "Humint",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/82bX2GK4PhaJQtfkTnfmd2P7erG.jpg",
+        "released": "2026-02-11"
+      },
+      {
+        "id": "tt28334938",
+        "title": "Clika",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/82Vh8PSzWtBi0CLWrnJdRhGYxEr.jpg",
+        "released": "2026-01-22"
+      },
+      {
+        "id": "tt38693888",
+        "title": "Youth",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/odMKGyeC2rGuvr3Yy7S8txD0sFx.jpg",
+        "released": "2026-03-19"
+      },
+      {
+        "id": "tt32474264",
+        "title": "Korean Kanakaraju",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vUEb8v8W5ANRXhydogbmjXfRfni.jpg",
+        "released": "2026-08-06"
+      },
+      {
+        "id": "tt39314348",
+        "title": "A Gorilla Story: Told by David Attenborough",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5X6VyjG0YYMbJu94l6xEY2YQvss.jpg",
+        "released": "2026-04-16"
+      },
+      {
+        "id": "tt36304003",
+        "title": "72 HOURS",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Bu1PW2R1XayqRqnl0aDOgMcrdS.jpg",
+        "released": "2026-07-20"
+      },
+      {
+        "id": "tt28769460",
+        "title": "Nukkad Naatak",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ouT4jOENHVyQ1tvrVK78CP9CBoq.jpg",
+        "released": "2024-12-05"
+      },
+      {
+        "id": "tt34459219",
+        "title": "The Breadwinner",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4apG9Xk6HQvV48JKEjSUeiebju7.jpg",
+        "released": "2026-05-29"
+      },
+      {
+        "id": "tt37971394",
+        "title": "Blast",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lpsUpXieodUhN6DlK9ZDnjkysLk.jpg",
+        "released": "2026-05-28"
+      },
+      {
+        "id": "tt32161542",
+        "title": "Mrithyunjay",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i3UOdLcukeGvG6jFah3moegzCPw.jpg",
+        "released": "2026-03-06"
+      },
+      {
+        "id": "tt37737315",
+        "title": "29",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aQZ4OxzaYTN7cRN7fALi9BhPucp.jpg",
+        "released": "2026-05-08"
+      },
+      {
+        "id": "tt39182439",
+        "title": "Con City",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pJ4UwvLpek1jK8d540Ho8xI08iL.jpg",
+        "released": "2026-06-26"
       },
       {
         "id": "tt38990864",
@@ -1221,22 +1221,10 @@
         "released": "2026-09-25"
       },
       {
-        "id": "tt39150035",
-        "title": "The Disciple: A Wu-Tang Fable",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/fmPDyVkC6xcvTl0WQOWIwDE0z0S.jpg",
-        "released": "2026-01-22"
-      },
-      {
-        "id": "tt36596965",
-        "title": "Mandaadi",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg",
-        "released": "2026-09-10"
-      },
-      {
-        "id": "tt38598321",
-        "title": "The Seemingly Perfect Family",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6zWfc362NggxvIkqgMsAR4PskfH.jpg",
-        "released": "2026-03-15"
+        "id": "tt39554253",
+        "title": "Us in the End",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jWK3fep9bswDb6EuarNgoIihDBa.jpg",
+        "released": "2026-05-27"
       },
       {
         "id": "tt49794576",
@@ -1251,34 +1239,10 @@
         "released": "2026-02-15"
       },
       {
-        "id": "tt39554253",
-        "title": "Us in the End",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jWK3fep9bswDb6EuarNgoIihDBa.jpg",
-        "released": "2026-05-27"
-      },
-      {
-        "id": "tt39132072",
-        "title": "Marcello Hernández: American Boy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qPTc7XVWYHldMn7UmYvGXWXv4I9.jpg",
-        "released": "2026-01-07"
-      },
-      {
         "id": "tt36364892",
         "title": "The Body in the Locker",
         "thumbnail": "https://image.tmdb.org/t/p/w500/4aBN0YZ6Jfb09fRSxyObfdSe2Ot.jpg",
         "released": "2025-11-23"
-      },
-      {
-        "id": "tt36607196",
-        "title": "Mikael: Hunter of Two Realms",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6cTjPb44nyDKYFMl7TFLbnpbAlm.jpg",
-        "released": "2026-03-31"
-      },
-      {
-        "id": "tt39631179",
-        "title": "Accused",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3FAQTMv64JINU5Pk6mePXQbze4M.jpg",
-        "released": "2026-02-27"
       },
       {
         "id": "tt40660080",
@@ -1299,22 +1263,10 @@
         "released": "2026-06-28"
       },
       {
-        "id": "tt42186253",
-        "title": "THE RIBBON HERO",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nUCkV0iODxbULZQ5vRN1sDjPrpk.jpg",
-        "released": "2026-06-23"
-      },
-      {
-        "id": "tt33397980",
-        "title": "Office Romance",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1HRUTqEVDmJC4L6tp6zd85MI6uH.jpg",
-        "released": "2026-06-04"
-      },
-      {
-        "id": "tt47597255",
-        "title": "Rob Lowe: The Outsider",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
-        "released": "2026-11-24"
+        "id": "tt34984613",
+        "title": "You, Always",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
+        "released": "2026-05-01"
       },
       {
         "id": "tt40891145",
@@ -1323,106 +1275,10 @@
         "released": "2026-04-16"
       },
       {
-        "id": "tt43699654",
-        "title": "Bill Maher- The Kennedy Center Mark Twain Prize for American Humor",
-        "thumbnail": "https://images.justwatch.com/poster/347469450/s332/img",
-        "released": "2026-01-01"
-      },
-      {
-        "id": "tt46084824",
-        "title": "General Mayhem: The Killing of Brigadier J",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iN2M4vfplS1m0QqixtNpe1vWM1g.jpg",
-        "released": "2026-09-18"
-      },
-      {
-        "id": "tt34888871",
-        "title": "Little Brother",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
-        "released": "2026-06-18"
-      },
-      {
-        "id": "tt37675037",
-        "title": "Maddie's Secret",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
-        "released": "2025-09-04"
-      },
-      {
-        "id": "tt33365126",
-        "title": "Carolina Caroline",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
-        "released": "2025-09-05"
-      },
-      {
-        "id": "tt15940132",
-        "title": "War Machine",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
-        "released": "2026-02-12"
-      },
-      {
-        "id": "tt44322266",
-        "title": "Turning Point: Generation 9/11",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/fSPbxVI1q5sCS4fegzoFByzE749.jpg",
-        "released": "2026-09-02"
-      },
-      {
-        "id": "tt34984613",
-        "title": "You, Always",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qpnJSPZxdr307Dn7dvKdEYMjbRG.jpg",
-        "released": "2026-05-01"
-      },
-      {
-        "id": "tt6611324",
-        "title": "Guarding Stars",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wWNizZ4IcSld3xXH1WEXziJiNJN.jpg",
-        "released": "2026-11-18"
-      },
-      {
-        "id": "tt40341984",
-        "title": "Harry Styles. One Night in Manchester.",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/AigpusxLychNPHCdB8jRVTEQ1kS.jpg",
-        "released": "2026-03-08"
-      },
-      {
-        "id": "tt39664733",
-        "title": "Kartavya",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/doTwMyAphlDL5Z8WqE3elWWvj8M.jpg",
-        "released": "2026-05-15"
-      },
-      {
-        "id": "tt41801280",
-        "title": "Untold UK: Liverpool's Miracle of Istanbul",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
-        "released": "2026-05-19"
-      },
-      {
-        "id": "tt38598912",
-        "title": "Skyscraper Live",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rXFbddDZvUcg2y5LSP24C7KCzW4.jpg",
-        "released": "2026-01-23"
-      },
-      {
-        "id": "tt43657327",
-        "title": "Big Chicken: A Fast Food Conspiracy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vNvkzG9HpVbnAPqAgkDJBzYi8be.jpg",
-        "released": "2026-08-05"
-      },
-      {
-        "id": "tt36429458",
-        "title": "Doing Life",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
-        "released": "2026-10-02"
-      },
-      {
         "id": "tt39369643",
         "title": "State of Fear",
         "thumbnail": "https://image.tmdb.org/t/p/w500/3Eaqedg8MAlnP51GYY8MCSIdTnV.jpg",
         "released": "2026-02-10"
-      },
-      {
-        "id": "tt49813394",
-        "title": "High End: The Watch Theft Ring",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4PpaTlM3cgjfGZJi0Trefjax01L.jpg",
-        "released": "2026-11-05"
       },
       {
         "id": "tt39390472",
@@ -1431,16 +1287,10 @@
         "released": "2026-04-26"
       },
       {
-        "id": "tt39377509",
-        "title": "The Lotto Winner",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sdPxiTp9bf2muVWyxptC5TSsalU.jpg",
-        "released": "2026-02-18"
-      },
-      {
-        "id": "tt27050858",
-        "title": "Drishyam: The Conclusion",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
-        "released": "2026-10-02"
+        "id": "tt38598321",
+        "title": "The Seemingly Perfect Family",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6zWfc362NggxvIkqgMsAR4PskfH.jpg",
+        "released": "2026-03-15"
       },
       {
         "id": "tt43701966",
@@ -1449,10 +1299,10 @@
         "released": "2026-08-11"
       },
       {
-        "id": "tt7374950",
-        "title": "Midwinter Break",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vkMOruokVnD05xSiwI2hWBzG7UD.jpg",
-        "released": "2026-02-20"
+        "id": "tt39132072",
+        "title": "Marcello Hernández: American Boy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qPTc7XVWYHldMn7UmYvGXWXv4I9.jpg",
+        "released": "2026-01-07"
       },
       {
         "id": "tt37675123",
@@ -1461,28 +1311,166 @@
         "released": "2026-11-12"
       },
       {
+        "id": "tt43699654",
+        "title": "Bill Maher- The Kennedy Center Mark Twain Prize for American Humor",
+        "thumbnail": "https://images.justwatch.com/poster/347469450/s332/img",
+        "released": "2026-01-01"
+      },
+      {
+        "id": "tt41801280",
+        "title": "Untold UK: Liverpool's Miracle of Istanbul",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
+        "released": "2026-05-19"
+      },
+      {
+        "id": "tt40341984",
+        "title": "Harry Styles. One Night in Manchester.",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AigpusxLychNPHCdB8jRVTEQ1kS.jpg",
+        "released": "2026-03-08"
+      },
+      {
+        "id": "tt36607196",
+        "title": "Mikael: Hunter of Two Realms",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6cTjPb44nyDKYFMl7TFLbnpbAlm.jpg",
+        "released": "2026-03-31"
+      },
+      {
+        "id": "tt37458112",
+        "title": "Kara",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uIrFdMWlJFdc1jPBP9bxeaISCDj.jpg",
+        "released": "2026-04-30"
+      },
+      {
+        "id": "tt39631179",
+        "title": "Accused",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3FAQTMv64JINU5Pk6mePXQbze4M.jpg",
+        "released": "2026-02-27"
+      },
+      {
+        "id": "tt38598912",
+        "title": "Skyscraper Live",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rXFbddDZvUcg2y5LSP24C7KCzW4.jpg",
+        "released": "2026-01-23"
+      },
+      {
+        "id": "tt49813394",
+        "title": "High End: The Watch Theft Ring",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4PpaTlM3cgjfGZJi0Trefjax01L.jpg",
+        "released": "2026-11-05"
+      },
+      {
+        "id": "tt36596965",
+        "title": "Mandaadi",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jLVMvJAmnVRo2lzbqtGiecLzPLy.jpg",
+        "released": "2026-09-10"
+      },
+      {
+        "id": "tt47597255",
+        "title": "Rob Lowe: The Outsider",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dydflxYhZ0UCS5gaz8iCKFcEAvE.jpg",
+        "released": "2026-11-24"
+      },
+      {
+        "id": "tt7374950",
+        "title": "Midwinter Break",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vkMOruokVnD05xSiwI2hWBzG7UD.jpg",
+        "released": "2026-02-20"
+      },
+      {
+        "id": "tt44322266",
+        "title": "Turning Point: Generation 9/11",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fSPbxVI1q5sCS4fegzoFByzE749.jpg",
+        "released": "2026-09-02"
+      },
+      {
+        "id": "tt33365126",
+        "title": "Carolina Caroline",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
+        "released": "2025-09-05"
+      },
+      {
+        "id": "tt34888871",
+        "title": "Little Brother",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
+        "released": "2026-06-18"
+      },
+      {
+        "id": "tt27050858",
+        "title": "Drishyam: The Conclusion",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/67FsF2kpgEZ1T5Qos4adgqm9dLf.jpg",
+        "released": "2026-10-02"
+      },
+      {
+        "id": "tt46084824",
+        "title": "General Mayhem: The Killing of Brigadier J",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iN2M4vfplS1m0QqixtNpe1vWM1g.jpg",
+        "released": "2026-09-18"
+      },
+      {
+        "id": "tt33397980",
+        "title": "Office Romance",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1HRUTqEVDmJC4L6tp6zd85MI6uH.jpg",
+        "released": "2026-06-04"
+      },
+      {
+        "id": "tt39150035",
+        "title": "The Disciple: A Wu-Tang Fable",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fmPDyVkC6xcvTl0WQOWIwDE0z0S.jpg",
+        "released": "2026-01-22"
+      },
+      {
+        "id": "tt42186253",
+        "title": "THE RIBBON HERO",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nUCkV0iODxbULZQ5vRN1sDjPrpk.jpg",
+        "released": "2026-06-23"
+      },
+      {
+        "id": "tt39664733",
+        "title": "Kartavya",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/doTwMyAphlDL5Z8WqE3elWWvj8M.jpg",
+        "released": "2026-05-15"
+      },
+      {
+        "id": "tt6611324",
+        "title": "Guarding Stars",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wWNizZ4IcSld3xXH1WEXziJiNJN.jpg",
+        "released": "2026-11-18"
+      },
+      {
+        "id": "tt39377509",
+        "title": "The Lotto Winner",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sdPxiTp9bf2muVWyxptC5TSsalU.jpg",
+        "released": "2026-02-18"
+      },
+      {
         "id": "tt32141377",
         "title": "28 Years Later: The Bone Temple",
         "thumbnail": "https://image.tmdb.org/t/p/w500/kK1BGkG3KAvWB0WMV1DfOx9yTMZ.jpg",
         "released": "2026-01-13"
       },
       {
-        "id": "tt33054858",
-        "title": "Pati Patni Aur Woh Do",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg",
-        "released": "2026-05-15"
+        "id": "tt15940132",
+        "title": "War Machine",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
+        "released": "2026-02-12"
       },
       {
-        "id": "tt45114585",
-        "title": "Nimesh Patel: Buy The Dip",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dBPlzg2HNhKxJgzKjPqGjytwBm0.jpg",
-        "released": "2026-09-22"
+        "id": "tt43657327",
+        "title": "Big Chicken: A Fast Food Conspiracy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vNvkzG9HpVbnAPqAgkDJBzYi8be.jpg",
+        "released": "2026-08-05"
       },
       {
-        "id": "tt43634457",
-        "title": "MLB Home Run Derby 2026",
-        "thumbnail": "https://images.justwatch.com/poster/347475741/s332/img",
-        "released": "2026-01-01"
+        "id": "tt37675037",
+        "title": "Maddie's Secret",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vADal7sH7E9xFr4w2k4V3EPSzF6.jpg",
+        "released": "2025-09-04"
+      },
+      {
+        "id": "tt36429458",
+        "title": "Doing Life",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5nZVjsCk5tWyyhLGt5U2TxsR85w.jpg",
+        "released": "2026-10-02"
       },
       {
         "id": "tt50817930",
@@ -1491,10 +1479,10 @@
         "released": "2026-11-11"
       },
       {
-        "id": "tt40383471",
-        "title": "Making of Lord of the Flies",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mjhgTkb3WVqyasATS3SQNh99qtN.jpg",
-        "released": "2026-02-26"
+        "id": "tt43634457",
+        "title": "MLB Home Run Derby 2026",
+        "thumbnail": "https://images.justwatch.com/poster/347475741/s332/img",
+        "released": "2026-01-01"
       },
       {
         "id": "tt37762750",
@@ -1503,10 +1491,10 @@
         "released": "2026-05-28"
       },
       {
-        "id": "tt37070354",
-        "title": "The Storm",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5YNjTi5AhbSM4hDOynJcgFfvKRn.jpg",
-        "released": "2026-10-15"
+        "id": "tt40383471",
+        "title": "Making of Lord of the Flies",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mjhgTkb3WVqyasATS3SQNh99qtN.jpg",
+        "released": "2026-02-26"
       },
       {
         "id": "tt40188247",
@@ -1515,136 +1503,10 @@
         "released": "2026-09-10"
       },
       {
-        "id": "tt36741457",
-        "title": "The Big Fake",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qNEL6chkH2s6gwvt0Jt9NfiXG8m.jpg",
-        "released": "2025-10-19"
-      },
-      {
-        "id": "tt37544992",
-        "title": "Baby Do Die Do",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jvfqp6gMlvHODYnBXoogqRyIs0k.jpg",
-        "released": "2026-07-03"
-      },
-      {
         "id": "tt41269788",
         "title": "Wanda Sykes: Legacy",
         "thumbnail": "https://image.tmdb.org/t/p/w500/nHE1A7YA51xegolfczZShIsO4dc.jpg",
         "released": "2026-05-19"
-      },
-      {
-        "id": "tt38793125",
-        "title": "Collision Course",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
-        "released": "2026-10-30"
-      },
-      {
-        "id": "tt39479604",
-        "title": "Katt Williams: The Last Report",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/n9UBtHFf1zYk6Vq93MFYdbZVAj4.jpg",
-        "released": "2026-02-10"
-      },
-      {
-        "id": "tt36590417",
-        "title": "Don't Say Good Luck",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
-        "released": "2026-08-13"
-      },
-      {
-        "id": "tt39228706",
-        "title": "Milky☆Subway: The Galactic Limited Express - the Movie",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/brQf6Odu4S6WzfVLuXLbOcbsOP2.jpg",
-        "released": "2026-02-06"
-      },
-      {
-        "id": "tt39382052",
-        "title": "Marty, Life Is Short",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
-        "released": "2026-05-11"
-      },
-      {
-        "id": "tt42863533",
-        "title": "Maternal Instinct",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
-        "released": "2026-06-11"
-      },
-      {
-        "id": "tt33301434",
-        "title": "Mile End Kicks",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qq3Q1tsxAxMqP38YTZKl8m5zmA4.jpg",
-        "released": "2025-09-04"
-      },
-      {
-        "id": "tt34611082",
-        "title": "Ladies First",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
-        "released": "2026-05-21"
-      },
-      {
-        "id": "tt39847629",
-        "title": "Lorne",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
-        "released": "2026-04-09"
-      },
-      {
-        "id": "tt44090278",
-        "title": "Baththa",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
-        "released": "2026-10-01"
-      },
-      {
-        "id": "tt43749709",
-        "title": "Grand Theft Auto VI: An Extended Look",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xTZuh9ziUjIyHBWO9OvqNIPqVWe.jpg",
-        "released": "2026-08-27"
-      },
-      {
-        "id": "tt48437216",
-        "title": "Instadocs: AI Gone Wild",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/g2emP9oTYXzpNyxgti8GKhjOveB.jpg",
-        "released": "2026-10-12"
-      },
-      {
-        "id": "tt35836025",
-        "title": "Vishwanath & Sons",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg",
-        "released": "2026-08-14"
-      },
-      {
-        "id": "tt39453404",
-        "title": "Schumacher ’94 – The Birth of a Legend",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/em19DrMkLSinf04NEhiRxTnVupI.jpg",
-        "released": "2026-10-02"
-      },
-      {
-        "id": "tt37961750",
-        "title": "A Child of My Own",
-        "thumbnail": "https://images.justwatch.com/poster/347448607/s332/img",
-        "released": "2026-01-01"
-      },
-      {
-        "id": "tt15181326",
-        "title": "Dead Man's Wire",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
-        "released": "2025-09-02"
-      },
-      {
-        "id": "tt38504402",
-        "title": "You, Me, Us",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg",
-        "released": "2026-10-29"
-      },
-      {
-        "id": "tt34498610",
-        "title": "Toaster",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cbYyWHc1dL1bfwEJbaMYDYKgWG2.jpg",
-        "released": "2026-04-15"
-      },
-      {
-        "id": "tt38915678",
-        "title": "Dorothy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
-        "released": "2026-09-11"
       },
       {
         "id": "tt39465484",
@@ -1653,52 +1515,10 @@
         "released": "2026-04-01"
       },
       {
-        "id": "tt39240255",
-        "title": "A Letter to My Youth",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iqrp25kOrskrFDOKkKQWhFkI69e.jpg",
-        "released": "2026-01-29"
-      },
-      {
         "id": "tt38590339",
         "title": "Famous Last Words",
         "thumbnail": "https://image.tmdb.org/t/p/w500/7XeqnAoymxqlyGEl7BC4TAT5ROI.jpg",
         "released": "2025-04-01"
-      },
-      {
-        "id": "tt39773309",
-        "title": "The Giant Falls",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/lARMzlnHtusEnY8LrTmNID92CJo.jpg",
-        "released": "2026-04-01"
-      },
-      {
-        "id": "tt43716819",
-        "title": "Beat Luke Littler",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5R93KfLerFyoy2YfL8k64cTPLiP.jpg",
-        "released": "2026-10-30"
-      },
-      {
-        "id": "tt31593809",
-        "title": "Biker",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cKuFTk3qqrASg2nopJwDdeAroeF.jpg",
-        "released": "2026-04-03"
-      },
-      {
-        "id": "tt36282134",
-        "title": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
-        "released": "2026-05-29"
-      },
-      {
-        "id": "tt34691287",
-        "title": "In a Holidaze",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
-        "released": "2026-12-02"
-      },
-      {
-        "id": "tt43682722",
-        "title": "14TH",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-        "released": "2026-10-09"
       },
       {
         "id": "tt43700603",
@@ -1707,22 +1527,190 @@
         "released": "2026-01-01"
       },
       {
-        "id": "tt36398562",
-        "title": "From the Ashes: The Pit",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/3OBRXbnlhZxMPpfLMLzQwF29IMC.jpg",
-        "released": "2026-01-21"
+        "id": "tt43716819",
+        "title": "Beat Luke Littler",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5R93KfLerFyoy2YfL8k64cTPLiP.jpg",
+        "released": "2026-10-30"
       },
       {
-        "id": "tt46670803",
-        "title": "Zainab Johnson: Toxically Optimistic",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/45aRvdvuLz2mooiHAe3j1bCFfHL.jpg",
-        "released": "2026-10-27"
+        "id": "tt37961750",
+        "title": "A Child of My Own",
+        "thumbnail": "https://images.justwatch.com/poster/347448607/s332/img",
+        "released": "2026-01-01"
+      },
+      {
+        "id": "tt38915678",
+        "title": "Dorothy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
+        "released": "2026-09-11"
+      },
+      {
+        "id": "tt39479604",
+        "title": "Katt Williams: The Last Report",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n9UBtHFf1zYk6Vq93MFYdbZVAj4.jpg",
+        "released": "2026-02-10"
+      },
+      {
+        "id": "tt31593809",
+        "title": "Biker",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cKuFTk3qqrASg2nopJwDdeAroeF.jpg",
+        "released": "2026-04-03"
+      },
+      {
+        "id": "tt34611082",
+        "title": "Ladies First",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
+        "released": "2026-05-21"
+      },
+      {
+        "id": "tt36741457",
+        "title": "The Big Fake",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qNEL6chkH2s6gwvt0Jt9NfiXG8m.jpg",
+        "released": "2025-10-19"
+      },
+      {
+        "id": "tt39453404",
+        "title": "Schumacher ’94 – The Birth of a Legend",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/em19DrMkLSinf04NEhiRxTnVupI.jpg",
+        "released": "2026-10-02"
+      },
+      {
+        "id": "tt37544992",
+        "title": "Baby Do Die Do",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jvfqp6gMlvHODYnBXoogqRyIs0k.jpg",
+        "released": "2026-07-03"
+      },
+      {
+        "id": "tt39228706",
+        "title": "Milky☆Subway: The Galactic Limited Express - the Movie",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/brQf6Odu4S6WzfVLuXLbOcbsOP2.jpg",
+        "released": "2026-02-06"
+      },
+      {
+        "id": "tt33054858",
+        "title": "Pati Patni Aur Woh Do",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/x0RUPvba4JlCCkyyEZGlQFIFVuF.jpg",
+        "released": "2026-05-15"
+      },
+      {
+        "id": "tt39240255",
+        "title": "A Letter to My Youth",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iqrp25kOrskrFDOKkKQWhFkI69e.jpg",
+        "released": "2026-01-29"
+      },
+      {
+        "id": "tt37070354",
+        "title": "The Storm",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5YNjTi5AhbSM4hDOynJcgFfvKRn.jpg",
+        "released": "2026-10-15"
+      },
+      {
+        "id": "tt34691287",
+        "title": "In a Holidaze",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+        "released": "2026-12-02"
+      },
+      {
+        "id": "tt43749709",
+        "title": "Grand Theft Auto VI: An Extended Look",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xTZuh9ziUjIyHBWO9OvqNIPqVWe.jpg",
+        "released": "2026-08-27"
+      },
+      {
+        "id": "tt39382052",
+        "title": "Marty, Life Is Short",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5u8r3iMUVeVejv8G2PrRvlTbogC.jpg",
+        "released": "2026-05-11"
+      },
+      {
+        "id": "tt36590417",
+        "title": "Don't Say Good Luck",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dgTKahWonzVLeN8Lm22WR2S7D0A.jpg",
+        "released": "2026-08-13"
+      },
+      {
+        "id": "tt48437216",
+        "title": "Instadocs: AI Gone Wild",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g2emP9oTYXzpNyxgti8GKhjOveB.jpg",
+        "released": "2026-10-12"
+      },
+      {
+        "id": "tt39847629",
+        "title": "Lorne",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/3n3mGGQI1HkmzUlcPubMZ9QvcJA.jpg",
+        "released": "2026-04-09"
+      },
+      {
+        "id": "tt50307351",
+        "title": "Tyson Fury",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
+        "released": "2026-11-27"
+      },
+      {
+        "id": "tt38504402",
+        "title": "You, Me, Us",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4Gw8ukw5aAUP1uzNtYZ0CNTUy5A.jpg",
+        "released": "2026-10-29"
+      },
+      {
+        "id": "tt39773309",
+        "title": "The Giant Falls",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lARMzlnHtusEnY8LrTmNID92CJo.jpg",
+        "released": "2026-04-01"
+      },
+      {
+        "id": "tt38793125",
+        "title": "Collision Course",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
+        "released": "2026-10-30"
+      },
+      {
+        "id": "tt39384300",
+        "title": "Less of a Stranger",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cXCoJk9AzGzfOSNCRDnLhfhyJHD.jpg",
+        "released": "2026-09-21"
+      },
+      {
+        "id": "tt34498610",
+        "title": "Toaster",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cbYyWHc1dL1bfwEJbaMYDYKgWG2.jpg",
+        "released": "2026-04-15"
+      },
+      {
+        "id": "tt42863533",
+        "title": "Maternal Instinct",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dOWWCLSwXS1MBtGEFeItbloiUEN.jpg",
+        "released": "2026-06-11"
+      },
+      {
+        "id": "tt15181326",
+        "title": "Dead Man's Wire",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
+        "released": "2025-09-02"
+      },
+      {
+        "id": "tt36282134",
+        "title": "Mononoke the Movie: Chapter III - The Curse of the Serpent",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/nANxmUdcF2cyBNjBMeG1LaXnw0n.jpg",
+        "released": "2026-05-29"
+      },
+      {
+        "id": "tt44090278",
+        "title": "Baththa",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7wHBYs8HHmTGe4nXLpMEAoDSK2o.jpg",
+        "released": "2026-10-01"
       },
       {
         "id": "tt32889884",
         "title": "Freefall: A Reckoning for Boeing",
         "thumbnail": "https://image.tmdb.org/t/p/w500/oadqt3V5c8j5ZIbYkdfQLcWzI4C.jpg",
         "released": "2026-06-14"
+      },
+      {
+        "id": "tt46670803",
+        "title": "Zainab Johnson: Toxically Optimistic",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/45aRvdvuLz2mooiHAe3j1bCFfHL.jpg",
+        "released": "2026-10-27"
       },
       {
         "id": "tt39162904",
@@ -1737,40 +1725,58 @@
         "released": "2026-02-14"
       },
       {
-        "id": "tt39749979",
-        "title": "My Dearest Assassin",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ul4dQcA68mtSx8J56N5gEcaCCtP.jpg",
-        "released": "2026-05-06"
-      },
-      {
-        "id": "tt35448218",
-        "title": "Epic - First Semester",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vqt0fIHy8dkSpUtVcrN1NaaANl8.jpg",
-        "released": "2026-09-10"
-      },
-      {
-        "id": "tt42192201",
-        "title": "Bride of the Year",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2AiO7wnTrY5ktq0pLco3eS6g8NL.jpg",
-        "released": "2026-05-15"
-      },
-      {
-        "id": "tt41001023",
-        "title": "Past Is Past",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2CKj7ePl3N0etd7jb2PJJ0OxGu6.jpg",
-        "released": "2026-03-19"
-      },
-      {
-        "id": "tt30387012",
-        "title": "Border 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/AmrCgmDPEJ6QxllS1rhjYwgO9Wb.jpg",
-        "released": "2026-01-23"
-      },
-      {
         "id": "tt43475091",
         "title": "Daddy's in Trouble",
         "thumbnail": "https://image.tmdb.org/t/p/w500/s99RBLQXE0GaqrlprP1HwV5HOQO.jpg",
         "released": "2026-04-23"
+      },
+      {
+        "id": "tt30176955",
+        "title": "Vadh 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Aj1Q7QPpt1kTrbNBRENPh0rwEot.jpg",
+        "released": "2025-11-23"
+      },
+      {
+        "id": "tt39140662",
+        "title": "Kidnapped: Elizabeth Smart",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
+        "released": "2026-01-20"
+      },
+      {
+        "id": "tt39389929",
+        "title": "The Investigation of Lucy Letby",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
+        "released": "2026-02-04"
+      },
+      {
+        "id": "tt40145204",
+        "title": "Mark Normand: None Too Pleased",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1tXecciNhN98sXK4quLlVWN1p9O.jpg",
+        "released": "2026-03-17"
+      },
+      {
+        "id": "tt38662472",
+        "title": "My Best Friend, His Girlfriend and Me",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aWLshM7DZECutuQVpMfhDiPZUQC.jpg",
+        "released": "2026-08-14"
+      },
+      {
+        "id": "tt43658408",
+        "title": "Heartstopper: Ending on a Hi",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sc786qffRbcmyu4NCtiSsg2J5ZJ.jpg",
+        "released": "2026-07-24"
+      },
+      {
+        "id": "tt37027309",
+        "title": "Therapy Done Right",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2gJiHJYhPXQy4ovDD5ZvSjwYfMZ.jpg",
+        "released": "2026-10-08"
+      },
+      {
+        "id": "tt34792531",
+        "title": "Avaraachan & Sons",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xFCMObAyeWE7iWFH30XNiOjcWsv.jpg",
+        "released": "2026-10-02"
       },
       {
         "id": "tt34385184",
@@ -1785,28 +1791,22 @@
         "released": "2026-04-09"
       },
       {
-        "id": "tt43658408",
-        "title": "Heartstopper: Ending on a Hi",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sc786qffRbcmyu4NCtiSsg2J5ZJ.jpg",
-        "released": "2026-07-24"
+        "id": "tt39749979",
+        "title": "My Dearest Assassin",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ul4dQcA68mtSx8J56N5gEcaCCtP.jpg",
+        "released": "2026-05-06"
       },
       {
-        "id": "tt39389929",
-        "title": "The Investigation of Lucy Letby",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qhNThwc72GqihJhXaP29Af5hJ2A.jpg",
-        "released": "2026-02-04"
+        "id": "tt19896510",
+        "title": "K-Pops!",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/72KQHN1xUO6gWHLRRPyJcCQXlve.jpg",
+        "released": "2024-09-07"
       },
       {
-        "id": "tt30176955",
-        "title": "Vadh 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/Aj1Q7QPpt1kTrbNBRENPh0rwEot.jpg",
-        "released": "2025-11-23"
-      },
-      {
-        "id": "tt37540875",
-        "title": "Roommates",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
-        "released": "2026-04-13"
+        "id": "tt40720168",
+        "title": "Nee Forever",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qEYp2LgileilGofZVVLL8Juuh2G.jpg",
+        "released": "2026-03-27"
       },
       {
         "id": "tt23289160",
@@ -1821,10 +1821,10 @@
         "released": "2014-11-06"
       },
       {
-        "id": "tt4190530",
-        "title": "Anthropoid",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5hUghRVVkBYufftfNQkGevY5AmE.jpg",
-        "released": "2016-07-01"
+        "id": "tt12003946",
+        "title": "Violent Night",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e8CpMgdyihz9Td7amQDqubPuzfN.jpg",
+        "released": "2022-11-30"
       },
       {
         "id": "tt4034354",
@@ -1833,28 +1833,22 @@
         "released": "2016-01-22"
       },
       {
-        "id": "tt12003946",
-        "title": "Violent Night",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/e8CpMgdyihz9Td7amQDqubPuzfN.jpg",
-        "released": "2022-11-30"
-      },
-      {
         "id": "tt35511966",
         "title": "LA BOLA NEGRA",
         "thumbnail": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
         "released": "2026-05-21"
       },
       {
-        "id": "tt4062536",
-        "title": "Green Room",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/evZicaR7nXe4LiD9G6QYTorcJGO.jpg",
-        "released": "2015-05-17"
-      },
-      {
         "id": "tt36413910",
         "title": "The Mosquito Bowl",
         "thumbnail": "https://image.tmdb.org/t/p/w500/zbT4sxoCEeFWlQG4SC5X9Q8v6PC.jpg",
         "released": "2026-10-22"
+      },
+      {
+        "id": "tt4062536",
+        "title": "Green Room",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/evZicaR7nXe4LiD9G6QYTorcJGO.jpg",
+        "released": "2015-05-17"
       },
       {
         "id": "tt32393988",
@@ -1869,16 +1863,16 @@
         "released": "2026-05-15"
       },
       {
-        "id": "tt0482571",
-        "title": "The Prestige",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
-        "released": "2006-10-17"
-      },
-      {
         "id": "tt0314331",
         "title": "Love Actually",
         "thumbnail": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
         "released": "2003-09-07"
+      },
+      {
+        "id": "tt0482571",
+        "title": "The Prestige",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Ag2B2KHKQPukjH7WutmgnnSNurZ.jpg",
+        "released": "2006-10-17"
       },
       {
         "id": "tt0080761",
@@ -1899,16 +1893,16 @@
         "released": "1997-07-21"
       },
       {
-        "id": "tt5177120",
-        "title": "The Ministry of Ungentlemanly Warfare",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg",
-        "released": "2024-04-08"
-      },
-      {
         "id": "tt12300742",
         "title": "Bugonia",
         "thumbnail": "https://image.tmdb.org/t/p/w500/rSdOua3wKMEaFWDcKAYWRjXQWOt.jpg",
         "released": "2025-08-28"
+      },
+      {
+        "id": "tt5177120",
+        "title": "The Ministry of Ungentlemanly Warfare",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8aF0iAKH9MJMYAZdi0Slg77RYa2.jpg",
+        "released": "2024-04-08"
       },
       {
         "id": "tt0126029",
@@ -1965,16 +1959,16 @@
         "released": "2002-10-02"
       },
       {
+        "id": "tt2347285",
+        "title": "The Best Christmas Pageant Ever",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6XjvhydAlXbQodoWbIf77H0Dd9R.jpg",
+        "released": "2024-11-02"
+      },
+      {
         "id": "tt38515310",
         "title": "A Dog's Perfect Christmas",
         "thumbnail": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
         "released": "2026-11-04"
-      },
-      {
-        "id": "tt12747748",
-        "title": "Leave the World Behind",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
-        "released": "2023-10-25"
       },
       {
         "id": "tt2194499",
@@ -1983,10 +1977,22 @@
         "released": "2013-06-27"
       },
       {
-        "id": "tt2347285",
-        "title": "The Best Christmas Pageant Ever",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6XjvhydAlXbQodoWbIf77H0Dd9R.jpg",
-        "released": "2024-11-02"
+        "id": "tt43682722",
+        "title": "14TH",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
+        "released": "2026-10-09"
+      },
+      {
+        "id": "tt12747748",
+        "title": "Leave the World Behind",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/29rhl1xopxA7JlGVVsf1UHfYPvN.jpg",
+        "released": "2023-10-25"
+      },
+      {
+        "id": "tt0172495",
+        "title": "Gladiator",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
+        "released": "2000-05-01"
       },
       {
         "id": "tt9764362",
@@ -2001,28 +2007,16 @@
         "released": "2002-06-06"
       },
       {
-        "id": "tt0167404",
-        "title": "The Sixth Sense",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
-        "released": "1999-08-02"
-      },
-      {
-        "id": "tt0172495",
-        "title": "Gladiator",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aDb548BOkFfI4nFm0kx8A3Ezh7H.jpg",
-        "released": "2000-05-01"
-      },
-      {
         "id": "tt0054215",
         "title": "Psycho",
         "thumbnail": "https://image.tmdb.org/t/p/w500/yz4QVqPx3h1hD1DfqqQkCq3rmxW.jpg",
         "released": "1960-06-16"
       },
       {
-        "id": "tt0209144",
-        "title": "Memento",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/nzlv62aC0octS5AklAiWpXLX9Z0.jpg",
-        "released": "2000-09-05"
+        "id": "tt0167404",
+        "title": "The Sixth Sense",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vOyfUXNFSnaTk7Vk5AjpsKTUWsu.jpg",
+        "released": "1999-08-02"
       },
       {
         "id": "tt31514146",
@@ -2055,6 +2049,18 @@
         "released": "2002-03-12"
       },
       {
+        "id": "tt0098554",
+        "title": "Uncle Buck",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/euWPWqpujKQg2KnfBUVkBSZ6kf4.jpg",
+        "released": "1989-08-16"
+      },
+      {
+        "id": "tt2935510",
+        "title": "Ad Astra",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg",
+        "released": "2019-08-29"
+      },
+      {
         "id": "tt1591095",
         "title": "Insidious",
         "thumbnail": "https://image.tmdb.org/t/p/w500/tmlDFIUpGRKiuWm9Ixc6CYDk4y0.jpg",
@@ -2067,22 +2073,10 @@
         "released": "2022-05-04"
       },
       {
-        "id": "tt2935510",
-        "title": "Ad Astra",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xBHvZcjRiWyobQ9kxBhO6B2dtRI.jpg",
-        "released": "2019-08-29"
-      },
-      {
         "id": "tt0090605",
         "title": "Aliens",
         "thumbnail": "https://image.tmdb.org/t/p/w500/r1x5JGpyqZU8PYhbs4UcrO1Xb6x.jpg",
         "released": "1986-07-14"
-      },
-      {
-        "id": "tt5362988",
-        "title": "Wind River",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pySivdR845Hom4u4T2WNkJxe6Ad.jpg",
-        "released": "2017-01-21"
       },
       {
         "id": "tt31036941",
@@ -2097,16 +2091,10 @@
         "released": "2013-05-21"
       },
       {
-        "id": "tt26743210",
-        "title": "How to Train Your Dragon",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
-        "released": "2025-06-06"
-      },
-      {
-        "id": "tt0098554",
-        "title": "Uncle Buck",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/euWPWqpujKQg2KnfBUVkBSZ6kf4.jpg",
-        "released": "1989-08-16"
+        "id": "tt5362988",
+        "title": "Wind River",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pySivdR845Hom4u4T2WNkJxe6Ad.jpg",
+        "released": "2017-01-21"
       },
       {
         "id": "tt4633694",
@@ -2115,76 +2103,16 @@
         "released": "2018-12-01"
       },
       {
+        "id": "tt26743210",
+        "title": "How to Train Your Dragon",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/53dsJ3oEnBhTBVMigWJ9tkA5bzJ.jpg",
+        "released": "2025-06-06"
+      },
+      {
         "id": "tt2906216",
         "title": "Dungeons & Dragons: Honor Among Thieves",
         "thumbnail": "https://image.tmdb.org/t/p/w500/v7UF7ypAqjsFZFdjksjQ7IUpXdn.jpg",
         "released": "2023-03-10"
-      },
-      {
-        "id": "tt11561116",
-        "title": "The Whisper Man",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ndRs5lADYm0PeVjuOxaMcInY0o2.jpg",
-        "released": "2026-08-27"
-      },
-      {
-        "id": "tt15474916",
-        "title": "Smile",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
-        "released": "2022-09-22"
-      },
-      {
-        "id": "tt1312221",
-        "title": "Frankenstein",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
-        "released": "2025-08-30"
-      },
-      {
-        "id": "tt1276104",
-        "title": "Looper",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg",
-        "released": "2012-09-26"
-      },
-      {
-        "id": "tt0092005",
-        "title": "Stand by Me",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg",
-        "released": "1986-08-08"
-      },
-      {
-        "id": "tt6966692",
-        "title": "Green Book",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",
-        "released": "2018-09-11"
-      },
-      {
-        "id": "tt29567915",
-        "title": "Nuremberg",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
-        "released": "2025-09-07"
-      },
-      {
-        "id": "tt0073195",
-        "title": "Jaws",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
-        "released": "1975-06-20"
-      },
-      {
-        "id": "tt10548174",
-        "title": "28 Years Later",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/n5FygjEppOvac6yEaowi26nTyw3.jpg",
-        "released": "2025-06-18"
-      },
-      {
-        "id": "tt15426294",
-        "title": "Gone in the Night",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/A1F9RpyLNbYyE9nE4INrVQh0b7T.jpg",
-        "released": "2022-03-13"
-      },
-      {
-        "id": "tt14364480",
-        "title": "Wake Up Dead Man: A Knives Out Mystery",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iV9LM8aUb83BjCCx2RUnKE5sSQg.jpg",
-        "released": "2025-09-06"
       },
       {
         "id": "tt4729430",
@@ -2193,22 +2121,94 @@
         "released": "2019-11-02"
       },
       {
-        "id": "tt2452042",
-        "title": "The Peanuts Movie",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aiwdwnl7RFs1vcBanOKr13ye3wE.jpg",
-        "released": "2015-10-19"
+        "id": "tt6966692",
+        "title": "Green Book",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7BsvSuDQuoqhWmU2fL7W2GOcZHU.jpg",
+        "released": "2018-09-11"
       },
       {
-        "id": "tt3470600",
-        "title": "Sing",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
-        "released": "2016-09-11"
+        "id": "tt15474916",
+        "title": "Smile",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aPqcQwu4VGEewPhagWNncDbJ9Xp.jpg",
+        "released": "2022-09-22"
+      },
+      {
+        "id": "tt0092005",
+        "title": "Stand by Me",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vz0w9BSehcqjDcJOjRaCk7fgJe7.jpg",
+        "released": "1986-08-08"
+      },
+      {
+        "id": "tt1312221",
+        "title": "Frankenstein",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/g4JtvGlQO7DByTI6frUobqvSL3R.jpg",
+        "released": "2025-08-30"
+      },
+      {
+        "id": "tt29567915",
+        "title": "Nuremberg",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xthXNYltOOm80vW5Kxjzxx5gvQ6.jpg",
+        "released": "2025-09-07"
       },
       {
         "id": "tt1386588",
         "title": "The Other Guys",
         "thumbnail": "https://image.tmdb.org/t/p/w500/wNEHNqo3MgHmj3BUiPSqqq5czcm.jpg",
         "released": "2010-08-02"
+      },
+      {
+        "id": "tt1276104",
+        "title": "Looper",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/sNjL6SqErDBE8OUZlrDLkexfsCj.jpg",
+        "released": "2012-09-26"
+      },
+      {
+        "id": "tt15426294",
+        "title": "Gone in the Night",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A1F9RpyLNbYyE9nE4INrVQh0b7T.jpg",
+        "released": "2022-03-13"
+      },
+      {
+        "id": "tt11561116",
+        "title": "The Whisper Man",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ndRs5lADYm0PeVjuOxaMcInY0o2.jpg",
+        "released": "2026-08-27"
+      },
+      {
+        "id": "tt10548174",
+        "title": "28 Years Later",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n5FygjEppOvac6yEaowi26nTyw3.jpg",
+        "released": "2025-06-18"
+      },
+      {
+        "id": "tt0073195",
+        "title": "Jaws",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lxM6kqilAdpdhqUl2biYp5frUxE.jpg",
+        "released": "1975-06-20"
+      },
+      {
+        "id": "tt14364480",
+        "title": "Wake Up Dead Man: A Knives Out Mystery",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iV9LM8aUb83BjCCx2RUnKE5sSQg.jpg",
+        "released": "2025-09-06"
+      },
+      {
+        "id": "tt2452042",
+        "title": "The Peanuts Movie",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aiwdwnl7RFs1vcBanOKr13ye3wE.jpg",
+        "released": "2015-10-19"
+      },
+      {
+        "id": "tt7664504",
+        "title": "Three Identical Strangers",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/esPoJNMBsgWXahv8gILIl5K6sFk.jpg",
+        "released": "2018-01-19"
+      },
+      {
+        "id": "tt3470600",
+        "title": "Sing",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rwopfpHqPCYBSgBuZwkaXXqHp14.jpg",
+        "released": "2016-09-11"
       },
       {
         "id": "tt0318627",
@@ -2229,22 +2229,10 @@
         "released": "2022-10-06"
       },
       {
-        "id": "tt10954984",
-        "title": "Nope",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg",
-        "released": "2022-07-18"
-      },
-      {
-        "id": "tt7664504",
-        "title": "Three Identical Strangers",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/esPoJNMBsgWXahv8gILIl5K6sFk.jpg",
-        "released": "2018-01-19"
-      },
-      {
-        "id": "tt0077416",
-        "title": "The Deer Hunter",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/bbGtogDZOg09bm42KIpCXUXICkh.jpg",
-        "released": "1978-12-08"
+        "id": "tt34966955",
+        "title": "Teenage Wasteland",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vRZ9gMr02HJFn3EOKNcXzP2vD54.jpg",
+        "released": "2025-01-28"
       },
       {
         "id": "tt0455944",
@@ -2253,28 +2241,10 @@
         "released": "2014-09-07"
       },
       {
-        "id": "tt0422720",
-        "title": "Marie Antoinette",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cybXGmv8Rjd5Os8Xml6YxMBQ0Zt.jpg",
-        "released": "2006-05-24"
-      },
-      {
-        "id": "tt34966955",
-        "title": "Teenage Wasteland",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vRZ9gMr02HJFn3EOKNcXzP2vD54.jpg",
-        "released": "2025-01-28"
-      },
-      {
-        "id": "tt0108160",
-        "title": "Sleepless in Seattle",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jAXfku1u1uaLGh4cUmK0ESf1pPu.jpg",
-        "released": "1993-06-24"
-      },
-      {
-        "id": "tt29268110",
-        "title": "Smile 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
-        "released": "2024-10-14"
+        "id": "tt10954984",
+        "title": "Nope",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/AcKVlWaNVVVFQwro3nLXqPljcYA.jpg",
+        "released": "2022-07-18"
       },
       {
         "id": "tt1790885",
@@ -2283,28 +2253,22 @@
         "released": "2012-12-19"
       },
       {
-        "id": "tt9853500",
-        "title": "Bandit",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/yph9PAbmjYPvyvbeZvdYIhCZHEu.jpg",
-        "released": "2022-09-23"
+        "id": "tt0422720",
+        "title": "Marie Antoinette",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cybXGmv8Rjd5Os8Xml6YxMBQ0Zt.jpg",
+        "released": "2006-05-24"
       },
       {
-        "id": "tt5776858",
-        "title": "Phantom Thread",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
-        "released": "2017-12-11"
+        "id": "tt29268110",
+        "title": "Smile 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ht8Uv9QPv9y7K0RvUyJIaXOZTfd.jpg",
+        "released": "2024-10-14"
       },
       {
-        "id": "tt4975722",
-        "title": "Moonlight",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qLnfEmPrDjJfPyyddLJPkXmshkp.jpg",
-        "released": "2016-09-02"
-      },
-      {
-        "id": "tt0319061",
-        "title": "Big Fish",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tjK063yCgaBAluVU72rZ6PKPH2l.jpg",
-        "released": "2003-12-04"
+        "id": "tt0108160",
+        "title": "Sleepless in Seattle",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jAXfku1u1uaLGh4cUmK0ESf1pPu.jpg",
+        "released": "1993-06-24"
       },
       {
         "id": "tt0319262",
@@ -2313,10 +2277,22 @@
         "released": "2004-05-17"
       },
       {
-        "id": "tt2713180",
-        "title": "Fury",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg",
-        "released": "2014-10-15"
+        "id": "tt4975722",
+        "title": "Moonlight",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qLnfEmPrDjJfPyyddLJPkXmshkp.jpg",
+        "released": "2016-09-02"
+      },
+      {
+        "id": "tt9853500",
+        "title": "Bandit",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yph9PAbmjYPvyvbeZvdYIhCZHEu.jpg",
+        "released": "2022-09-23"
+      },
+      {
+        "id": "tt0319061",
+        "title": "Big Fish",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tjK063yCgaBAluVU72rZ6PKPH2l.jpg",
+        "released": "2003-12-04"
       },
       {
         "id": "tt3513548",
@@ -2325,10 +2301,10 @@
         "released": "2019-11-20"
       },
       {
-        "id": "tt0099487",
-        "title": "Edward Scissorhands",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/e0FqKFvGPdQNWG8tF9cZBtev9Em.jpg",
-        "released": "1990-12-06"
+        "id": "tt2713180",
+        "title": "Fury",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg",
+        "released": "2014-10-15"
       },
       {
         "id": "tt1124035",
@@ -2337,10 +2313,28 @@
         "released": "2011-08-31"
       },
       {
-        "id": "tt0072271",
-        "title": "The Texas Chain Saw Massacre",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
-        "released": "1974-10-01"
+        "id": "tt5563334",
+        "title": "The Good Liar",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6kmxXfg3aSWrzUlEPt2L0YD4jz9.jpg",
+        "released": "2019-11-08"
+      },
+      {
+        "id": "tt0099487",
+        "title": "Edward Scissorhands",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e0FqKFvGPdQNWG8tF9cZBtev9Em.jpg",
+        "released": "1990-12-06"
+      },
+      {
+        "id": "tt0077416",
+        "title": "The Deer Hunter",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bbGtogDZOg09bm42KIpCXUXICkh.jpg",
+        "released": "1978-12-08"
+      },
+      {
+        "id": "tt2279339",
+        "title": "Love the Coopers",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/aHJhk1aWviX9RAbbljFyPO04yrt.jpg",
+        "released": "2015-11-12"
       },
       {
         "id": "tt30274401",
@@ -2361,16 +2355,40 @@
         "released": "2020-06-05"
       },
       {
+        "id": "tt30343021",
+        "title": "Song Sung Blue",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xStmzLprgzqjzfvpBI7uTbcRpwQ.jpg",
+        "released": "2025-10-26"
+      },
+      {
+        "id": "tt39313557",
+        "title": "The Christmas Switch",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
+        "released": "2026-11-12"
+      },
+      {
+        "id": "tt0072271",
+        "title": "The Texas Chain Saw Massacre",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mpgkRPH1GNkMCgdPk2OMyHzAks7.jpg",
+        "released": "1974-10-01"
+      },
+      {
         "id": "tt0102685",
         "title": "Point Break",
         "thumbnail": "https://image.tmdb.org/t/p/w500/tlbERIghrQ4oofqlbF7H0K0EYnx.jpg",
         "released": "1991-07-10"
       },
       {
-        "id": "tt30343021",
-        "title": "Song Sung Blue",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xStmzLprgzqjzfvpBI7uTbcRpwQ.jpg",
-        "released": "2025-10-26"
+        "id": "tt0458352",
+        "title": "The Devil Wears Prada",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8912AsVuS7Sj915apArUFbv6F9L.jpg",
+        "released": "2006-06-19"
+      },
+      {
+        "id": "tt5776858",
+        "title": "Phantom Thread",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
+        "released": "2017-12-11"
       },
       {
         "id": "tt0482606",
@@ -2397,40 +2415,10 @@
         "released": "2016-03-12"
       },
       {
-        "id": "tt0458352",
-        "title": "The Devil Wears Prada",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8912AsVuS7Sj915apArUFbv6F9L.jpg",
-        "released": "2006-06-19"
-      },
-      {
-        "id": "tt39313557",
-        "title": "The Christmas Switch",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
-        "released": "2026-11-12"
-      },
-      {
-        "id": "tt30180830",
-        "title": "Sasquatch Sunset",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9zdqkbwVGrUl0biGCqCOgvbgaM5.jpg",
-        "released": "2024-01-19"
-      },
-      {
         "id": "tt0098627",
         "title": "Weekend at Bernie's",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xhjZPqqefyZQawSCnVUmCwkpaIw.jpg",
         "released": "1989-07-05"
-      },
-      {
-        "id": "tt2279339",
-        "title": "Love the Coopers",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/aHJhk1aWviX9RAbbljFyPO04yrt.jpg",
-        "released": "2015-11-12"
-      },
-      {
-        "id": "tt5563334",
-        "title": "The Good Liar",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6kmxXfg3aSWrzUlEPt2L0YD4jz9.jpg",
-        "released": "2019-11-08"
       },
       {
         "id": "tt1374989",
@@ -2445,22 +2433,10 @@
         "released": "2015-09-25"
       },
       {
-        "id": "tt1288558",
-        "title": "Evil Dead",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1gDV0Lm9y8ufIKzyf0h0GBgb9Zj.jpg",
-        "released": "2013-03-08"
-      },
-      {
         "id": "tt3215824",
         "title": "Those Who Wish Me Dead",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xCEg6KowNISWvMh8GvPSxtdf9TO.jpg",
         "released": "2021-05-05"
-      },
-      {
-        "id": "tt12731980",
-        "title": "Old Henry",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eE1SL0QoDsvAMqQly56IkRtlN1W.jpg",
-        "released": "2021-09-07"
       },
       {
         "id": "tt7395114",
@@ -2469,16 +2445,52 @@
         "released": "2020-09-11"
       },
       {
-        "id": "tt0298148",
-        "title": "Shrek 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
-        "released": "2004-05-15"
+        "id": "tt1649419",
+        "title": "The Impossible",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k0DLCiDbnYywOHiISALbl2EH2NE.jpg",
+        "released": "2012-09-09"
+      },
+      {
+        "id": "tt0120484",
+        "title": "The Waterboy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/miT42qWYC4D0n2mXNzJ9VfhheWW.jpg",
+        "released": "1998-11-06"
       },
       {
         "id": "tt2428170",
         "title": "Creep",
         "thumbnail": "https://image.tmdb.org/t/p/w500/qn53D574tT0YRyLgirEFHQwGUXw.jpg",
         "released": "2014-03-08"
+      },
+      {
+        "id": "tt1288558",
+        "title": "Evil Dead",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1gDV0Lm9y8ufIKzyf0h0GBgb9Zj.jpg",
+        "released": "2013-03-08"
+      },
+      {
+        "id": "tt37275992",
+        "title": "The Secret Woman",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5FC5vUHFz0fbJOd0bhyzJpCSLrc.jpg",
+        "released": "2026-08-28"
+      },
+      {
+        "id": "tt12731980",
+        "title": "Old Henry",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eE1SL0QoDsvAMqQly56IkRtlN1W.jpg",
+        "released": "2021-09-07"
+      },
+      {
+        "id": "tt17663992",
+        "title": "Scream VI",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
+        "released": "2023-03-06"
+      },
+      {
+        "id": "tt0298148",
+        "title": "Shrek 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg",
+        "released": "2004-05-15"
       },
       {
         "id": "tt0790604",
@@ -2493,22 +2505,10 @@
         "released": "2016-09-09"
       },
       {
-        "id": "tt37275992",
-        "title": "The Secret Woman",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5FC5vUHFz0fbJOd0bhyzJpCSLrc.jpg",
-        "released": "2026-08-28"
-      },
-      {
-        "id": "tt17663992",
-        "title": "Scream VI",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wDWwtvkRRlgTiUr6TyLSMX8FCuZ.jpg",
-        "released": "2023-03-06"
-      },
-      {
-        "id": "tt1649419",
-        "title": "The Impossible",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/k0DLCiDbnYywOHiISALbl2EH2NE.jpg",
-        "released": "2012-09-09"
+        "id": "tt30180830",
+        "title": "Sasquatch Sunset",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9zdqkbwVGrUl0biGCqCOgvbgaM5.jpg",
+        "released": "2024-01-19"
       },
       {
         "id": "tt0289765",
@@ -2523,22 +2523,10 @@
         "released": "2008-10-05"
       },
       {
-        "id": "tt0120484",
-        "title": "The Waterboy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/miT42qWYC4D0n2mXNzJ9VfhheWW.jpg",
-        "released": "1998-11-06"
-      },
-      {
         "id": "tt11301886",
         "title": "Rebel Ridge",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xEt2GSz9z5rSVpIHMiGdtf0czyf.jpg",
         "released": "2024-08-27"
-      },
-      {
-        "id": "tt1232829",
-        "title": "21 Jump Street",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8v3Sqv9UcIUC4ebmpKWROqPBINZ.jpg",
-        "released": "2012-03-12"
       },
       {
         "id": "tt0119345",
@@ -2547,16 +2535,22 @@
         "released": "1997-10-09"
       },
       {
-        "id": "tt0080455",
-        "title": "The Blues Brothers",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/b0hq1d2d7FIvRGNLewKLm79JNTK.jpg",
-        "released": "1980-06-16"
+        "id": "tt1232829",
+        "title": "21 Jump Street",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8v3Sqv9UcIUC4ebmpKWROqPBINZ.jpg",
+        "released": "2012-03-12"
       },
       {
         "id": "tt7144666",
         "title": "The Black Phone",
         "thumbnail": "https://image.tmdb.org/t/p/w500/p9ZUzCyy9wRTDuuQexkQ78R2BgF.jpg",
         "released": "2021-09-25"
+      },
+      {
+        "id": "tt0080455",
+        "title": "The Blues Brothers",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b0hq1d2d7FIvRGNLewKLm79JNTK.jpg",
+        "released": "1980-06-16"
       },
       {
         "id": "tt0064276",
@@ -2571,22 +2565,16 @@
         "released": "2000-08-25"
       },
       {
-        "id": "tt29768334",
-        "title": "Train Dreams",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
-        "released": "2025-01-26"
-      },
-      {
-        "id": "tt4276820",
-        "title": "The Founder",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8gLIksu5ggdfBL1UbeTeonHquxl.jpg",
-        "released": "2016-11-24"
-      },
-      {
         "id": "tt5859238",
         "title": "Lucky",
         "thumbnail": "https://image.tmdb.org/t/p/w500/fy2K8jqCV9rNC8fHx9muPJTNaqs.jpg",
         "released": "2017-03-11"
+      },
+      {
+        "id": "tt29768334",
+        "title": "Train Dreams",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
+        "released": "2025-01-26"
       },
       {
         "id": "tt6499752",
@@ -2601,6 +2589,12 @@
         "released": "2018-01-21"
       },
       {
+        "id": "tt37969239",
+        "title": "The Bend in the River",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
+        "released": "2025-08-30"
+      },
+      {
         "id": "tt2652092",
         "title": "The Good Lie",
         "thumbnail": "https://image.tmdb.org/t/p/w500/yAhoeIwwtPxJ7uf9HLIMHIqWFnL.jpg",
@@ -2611,6 +2605,12 @@
         "title": "This Is Where I Leave You",
         "thumbnail": "https://image.tmdb.org/t/p/w500/rVUI2267FdetVWz9UBQbqTmRVhQ.jpg",
         "released": "2014-09-07"
+      },
+      {
+        "id": "tt4276820",
+        "title": "The Founder",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8gLIksu5ggdfBL1UbeTeonHquxl.jpg",
+        "released": "2016-11-24"
       },
       {
         "id": "tt5638642",
@@ -2631,12 +2631,6 @@
         "released": "2006-05-16"
       },
       {
-        "id": "tt3110958",
-        "title": "Now You See Me 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/A81kDB6a1K86YLlcOtZB27jriJh.jpg",
-        "released": "2016-06-02"
-      },
-      {
         "id": "tt1972591",
         "title": "King Arthur: Legend of the Sword",
         "thumbnail": "https://image.tmdb.org/t/p/w500/9kKXH6eJpzoFGhCbTN3FVwSQK3n.jpg",
@@ -2649,10 +2643,10 @@
         "released": "2009-11-22"
       },
       {
-        "id": "tt5442430",
-        "title": "Life",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wztfli5NgYDgurVgShNflvnyA3Z.jpg",
-        "released": "2017-03-18"
+        "id": "tt3110958",
+        "title": "Now You See Me 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/A81kDB6a1K86YLlcOtZB27jriJh.jpg",
+        "released": "2016-06-02"
       },
       {
         "id": "tt0381707",
@@ -2661,10 +2655,22 @@
         "released": "2004-06-23"
       },
       {
+        "id": "tt11271800",
+        "title": "Mayday",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dNyaHdnXM5ewq0zI0qsdjrpMJ0g.jpg",
+        "released": "2021-01-31"
+      },
+      {
         "id": "tt3427252",
         "title": "The Boogeyman",
         "thumbnail": "https://image.tmdb.org/t/p/w500/pYwZdnXVnVxAr7dx4MEK7tTK9gI.jpg",
         "released": "2023-05-23"
+      },
+      {
+        "id": "tt5442430",
+        "title": "Life",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wztfli5NgYDgurVgShNflvnyA3Z.jpg",
+        "released": "2017-03-18"
       },
       {
         "id": "tt38267923",
@@ -2673,16 +2679,16 @@
         "released": "2026-08-29"
       },
       {
-        "id": "tt11271800",
-        "title": "Mayday",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dNyaHdnXM5ewq0zI0qsdjrpMJ0g.jpg",
-        "released": "2021-01-31"
-      },
-      {
         "id": "tt0139414",
         "title": "Lake Placid",
         "thumbnail": "https://image.tmdb.org/t/p/w500/pEszakCP8j9E9S0UPLfEa3Cad3O.jpg",
         "released": "1999-07-15"
+      },
+      {
+        "id": "tt39370903",
+        "title": "Secrets",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+        "released": "2026-11-29"
       },
       {
         "id": "tt21867434",
@@ -2691,16 +2697,10 @@
         "released": "2023-02-13"
       },
       {
-        "id": "tt8980602",
-        "title": "The Kid Detective",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/2WrT8AZUcDicvf5m8KVgspQEHK3.jpg",
-        "released": "2020-10-16"
-      },
-      {
-        "id": "tt0419294",
-        "title": "The Three Burials of Melquiades Estrada",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uHOEb6mo45qMSJaZqbkVa7oW1Y7.jpg",
-        "released": "2005-05-20"
+        "id": "tt0097441",
+        "title": "Glory",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
+        "released": "1989-12-15"
       },
       {
         "id": "tt9218128",
@@ -2709,16 +2709,16 @@
         "released": "2024-10-18"
       },
       {
-        "id": "tt5726616",
-        "title": "Call Me by Your Name",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
-        "released": "2017-01-22"
+        "id": "tt8272064",
+        "title": "Knock at the Cabin",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dm06L9pxDOL9jNSK4Cb6y139rrG.jpg",
+        "released": "2023-01-29"
       },
       {
-        "id": "tt0097441",
-        "title": "Glory",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pGDzBjZvzmSCIEduQBfESLMiwtp.jpg",
-        "released": "1989-12-15"
+        "id": "tt8980602",
+        "title": "The Kid Detective",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/2WrT8AZUcDicvf5m8KVgspQEHK3.jpg",
+        "released": "2020-10-16"
       },
       {
         "id": "tt12374656",
@@ -2727,10 +2727,22 @@
         "released": "2022-09-09"
       },
       {
-        "id": "tt0097351",
-        "title": "Field of Dreams",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oeM7nAw6FVFICwUaXKCRkDsKjqO.jpg",
-        "released": "1989-04-21"
+        "id": "tt32135632",
+        "title": "LifeHack",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
+        "released": "2025-03-08"
+      },
+      {
+        "id": "tt37540875",
+        "title": "Roommates",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
+        "released": "2026-04-13"
+      },
+      {
+        "id": "tt5726616",
+        "title": "Call Me by Your Name",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gXiE0WveDnT0n5J4sW9TMxXF4oT.jpg",
+        "released": "2017-01-22"
       },
       {
         "id": "tt8760708",
@@ -2739,28 +2751,10 @@
         "released": "2022-12-07"
       },
       {
-        "id": "tt8272064",
-        "title": "Knock at the Cabin",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dm06L9pxDOL9jNSK4Cb6y139rrG.jpg",
-        "released": "2023-01-29"
-      },
-      {
         "id": "tt4196776",
         "title": "Jason Bourne",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xA7N41glw17MBQtcWSm2eBlBRuG.jpg",
         "released": "2016-07-11"
-      },
-      {
-        "id": "tt32135632",
-        "title": "LifeHack",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
-        "released": "2025-03-08"
-      },
-      {
-        "id": "tt2990140",
-        "title": "The Christmas Chronicles",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
-        "released": "2018-11-22"
       },
       {
         "id": "tt17372462",
@@ -2769,10 +2763,22 @@
         "released": "2022-04-29"
       },
       {
+        "id": "tt0097351",
+        "title": "Field of Dreams",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oeM7nAw6FVFICwUaXKCRkDsKjqO.jpg",
+        "released": "1989-04-21"
+      },
+      {
         "id": "tt2592614",
         "title": "Resident Evil: The Final Chapter",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gytKL6fimeiTIjd9kl5bfjY2k4C.jpg",
         "released": "2016-12-13"
+      },
+      {
+        "id": "tt2990140",
+        "title": "The Christmas Chronicles",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5Il2EMSF2KecrUKZPuen6BZmaCP.jpg",
+        "released": "2018-11-22"
       },
       {
         "id": "tt1478338",
@@ -2781,16 +2787,16 @@
         "released": "2011-03-13"
       },
       {
-        "id": "tt32820897",
-        "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
-        "released": "2025-07-18"
-      },
-      {
         "id": "tt18968540",
         "title": "Incantation",
         "thumbnail": "https://image.tmdb.org/t/p/w500/cWz28oGV3cSajWdziVQbqrYCmnX.jpg",
         "released": "2022-03-18"
+      },
+      {
+        "id": "tt32820897",
+        "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/fWVSwgjpT2D78VUh6X8UBd2rorW.jpg",
+        "released": "2025-07-18"
       },
       {
         "id": "tt29644189",
@@ -2805,10 +2811,10 @@
         "released": "2013-09-12"
       },
       {
-        "id": "tt10682266",
-        "title": "Hubie Halloween",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dbhC6qRydXyRmpUdcl9bL9rARya.jpg",
-        "released": "2020-10-07"
+        "id": "tt39390497",
+        "title": "Facing El Chapo",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
+        "released": "2026-08-21"
       },
       {
         "id": "tt0372183",
@@ -2817,16 +2823,22 @@
         "released": "2004-07-15"
       },
       {
-        "id": "tt39390497",
-        "title": "Facing El Chapo",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
-        "released": "2026-08-21"
+        "id": "tt10682266",
+        "title": "Hubie Halloween",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dbhC6qRydXyRmpUdcl9bL9rARya.jpg",
+        "released": "2020-10-07"
       },
       {
         "id": "tt4361050",
         "title": "Ouija: Origin of Evil",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gwynHc2RrOFaplYMMpQRpr3TIA4.jpg",
         "released": "2016-10-20"
+      },
+      {
+        "id": "tt2057392",
+        "title": "Eye in the Sky",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/faRGb9SuyGuZpsNRoIxoVSLLCId.jpg",
+        "released": "2015-09-07"
       },
       {
         "id": "tt30955489",
@@ -2847,16 +2859,10 @@
         "released": "2010-09-01"
       },
       {
-        "id": "tt2057392",
-        "title": "Eye in the Sky",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/faRGb9SuyGuZpsNRoIxoVSLLCId.jpg",
-        "released": "2015-09-07"
-      },
-      {
-        "id": "tt1300851",
-        "title": "The Boondock Saints II: All Saints Day",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jFHtFInp3tYIBxkwWMfNJf1RBZW.jpg",
-        "released": "2009-11-24"
+        "id": "tt0419294",
+        "title": "The Three Burials of Melquiades Estrada",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uHOEb6mo45qMSJaZqbkVa7oW1Y7.jpg",
+        "released": "2005-05-20"
       },
       {
         "id": "tt20916568",
@@ -2869,12 +2875,6 @@
         "title": "Resident Evil: Retribution",
         "thumbnail": "https://image.tmdb.org/t/p/w500/cHFLp5jg2Q3pCDIqUQrsM8nr1Wi.jpg",
         "released": "2012-09-12"
-      },
-      {
-        "id": "tt0139134",
-        "title": "Cruel Intentions",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/76cCsRtQ5MJBAqoigojXsLXLJwh.jpg",
-        "released": "1999-02-25"
       },
       {
         "id": "tt1971352",
@@ -2893,6 +2893,24 @@
         "title": "Girl in the Picture",
         "thumbnail": "https://image.tmdb.org/t/p/w500/w6dnirDUhvWuHy91QECqGSYmOpa.jpg",
         "released": "2022-07-06"
+      },
+      {
+        "id": "tt0139134",
+        "title": "Cruel Intentions",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/76cCsRtQ5MJBAqoigojXsLXLJwh.jpg",
+        "released": "1999-02-25"
+      },
+      {
+        "id": "tt1300851",
+        "title": "The Boondock Saints II: All Saints Day",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jFHtFInp3tYIBxkwWMfNJf1RBZW.jpg",
+        "released": "2009-11-24"
+      },
+      {
+        "id": "tt33852162",
+        "title": "A Private Life",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/grozteYTaspY4xaJRt3nw4zMtTs.jpg",
+        "released": "2025-05-20"
       },
       {
         "id": "tt3469046",
@@ -2919,10 +2937,10 @@
         "released": "2018-01-20"
       },
       {
-        "id": "tt33852162",
-        "title": "A Private Life",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/grozteYTaspY4xaJRt3nw4zMtTs.jpg",
-        "released": "2025-05-20"
+        "id": "tt0082198",
+        "title": "Conan the Barbarian",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qw2A587Ee61IwcSOLNFRhuOACZZ.jpg",
+        "released": "1982-03-16"
       },
       {
         "id": "tt13433802",
@@ -2931,16 +2949,10 @@
         "released": "2024-06-26"
       },
       {
-        "id": "tt0082198",
-        "title": "Conan the Barbarian",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/qw2A587Ee61IwcSOLNFRhuOACZZ.jpg",
-        "released": "1982-03-16"
-      },
-      {
-        "id": "tt2294449",
-        "title": "22 Jump Street",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/850chzYHYbT3IISl6Q7dbBuFP2B.jpg",
-        "released": "2014-06-04"
+        "id": "tt23137390",
+        "title": "Immaculate",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zyopv7D5j7cfswG0NYiA14qAdPC.jpg",
+        "released": "2024-03-12"
       },
       {
         "id": "tt4630562",
@@ -2949,28 +2961,10 @@
         "released": "2017-04-04"
       },
       {
-        "id": "tt23137390",
-        "title": "Immaculate",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zyopv7D5j7cfswG0NYiA14qAdPC.jpg",
-        "released": "2024-03-12"
-      },
-      {
-        "id": "tt2039338",
-        "title": "Flatliners",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/e9NHATN0TJW6ZZPLLWFsKdilVl1.jpg",
-        "released": "2017-09-28"
-      },
-      {
         "id": "tt8363392",
         "title": "Blackout",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xDgnmbdWS59NtTPdzujdZGuPUPZ.jpg",
         "released": "2022-10-12"
-      },
-      {
-        "id": "tt4996328",
-        "title": "Ordinary Angels",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wdi9kEU4W2UeBTtdqOPZISGMtDR.jpg",
-        "released": "2024-02-19"
       },
       {
         "id": "tt12427158",
@@ -2979,10 +2973,22 @@
         "released": "2023-01-22"
       },
       {
-        "id": "tt39201392",
-        "title": "All for Christmas",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/oGdv5eh69qZBws5vjIFJvvSH1Uz.jpg",
-        "released": "2026-11-24"
+        "id": "tt2294449",
+        "title": "22 Jump Street",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/850chzYHYbT3IISl6Q7dbBuFP2B.jpg",
+        "released": "2014-06-04"
+      },
+      {
+        "id": "tt2039338",
+        "title": "Flatliners",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/e9NHATN0TJW6ZZPLLWFsKdilVl1.jpg",
+        "released": "2017-09-28"
+      },
+      {
+        "id": "tt1279935",
+        "title": "Date Night",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9ftaHHJW2IrtnGbazdn5SP8V7Cf.jpg",
+        "released": "2010-04-08"
       },
       {
         "id": "tt34963034",
@@ -2991,10 +2997,22 @@
         "released": "2025-01-24"
       },
       {
+        "id": "tt4996328",
+        "title": "Ordinary Angels",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wdi9kEU4W2UeBTtdqOPZISGMtDR.jpg",
+        "released": "2024-02-19"
+      },
+      {
         "id": "tt2312718",
         "title": "Homefront",
         "thumbnail": "https://image.tmdb.org/t/p/w500/v55tfjL3QGeabkXAMXPb4olwjL0.jpg",
         "released": "2013-11-12"
+      },
+      {
+        "id": "tt39201392",
+        "title": "All for Christmas",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/oGdv5eh69qZBws5vjIFJvvSH1Uz.jpg",
+        "released": "2026-11-24"
       },
       {
         "id": "tt24852126",
@@ -3003,16 +3021,16 @@
         "released": "2025-11-25"
       },
       {
-        "id": "tt14577874",
-        "title": "It's What's Inside",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6jzwaLoDurD6Jn2ILb42nFcn3xq.jpg",
-        "released": "2024-01-19"
-      },
-      {
         "id": "tt10799690",
         "title": "Trap House",
         "thumbnail": "https://image.tmdb.org/t/p/w500/6tpAPeuuqbVnYWWPoOLEDLSBU7a.jpg",
         "released": "2025-11-14"
+      },
+      {
+        "id": "tt14577874",
+        "title": "It's What's Inside",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6jzwaLoDurD6Jn2ILb42nFcn3xq.jpg",
+        "released": "2024-01-19"
       },
       {
         "id": "tt12358104",
@@ -3025,6 +3043,12 @@
         "title": "The Ruins",
         "thumbnail": "https://image.tmdb.org/t/p/w500/6HpicbiT7xmlMjQXOSCeNoLZGpf.jpg",
         "released": "2008-04-02"
+      },
+      {
+        "id": "tt5895028",
+        "title": "13th",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tcKNWD6IFPPsvkpvyZ548naz0is.jpg",
+        "released": "2016-09-30"
       },
       {
         "id": "tt12579470",
@@ -3051,10 +3075,10 @@
         "released": "2025-11-30"
       },
       {
-        "id": "tt0440963",
-        "title": "The Bourne Ultimatum",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg",
-        "released": "2007-07-25"
+        "id": "tt10886166",
+        "title": "365 Days",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6KwrHucIE3CvNT7kTm2MAlZ4fYF.jpg",
+        "released": "2020-02-06"
       },
       {
         "id": "tt0086154",
@@ -3063,28 +3087,10 @@
         "released": "1983-06-03"
       },
       {
-        "id": "tt15339570",
-        "title": "Champions",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/i46Gke8Kg3uH2K5eM0rDo4HzPtq.jpg",
-        "released": "2023-02-27"
-      },
-      {
-        "id": "tt10886166",
-        "title": "365 Days",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6KwrHucIE3CvNT7kTm2MAlZ4fYF.jpg",
-        "released": "2020-02-06"
-      },
-      {
-        "id": "tt8041270",
-        "title": "Jurassic World Dominion",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jbAvCACjLf1ZG0unB2tdmx5HAf1.jpg",
-        "released": "2022-05-23"
-      },
-      {
-        "id": "tt31844586",
-        "title": "Sisu: Road to Revenge",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
-        "released": "2025-09-21"
+        "id": "tt0440963",
+        "title": "The Bourne Ultimatum",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/15rMz5MRXFp7CP4VxhjYw4y0FUn.jpg",
+        "released": "2007-07-25"
       },
       {
         "id": "tt1791682",
@@ -3099,16 +3105,28 @@
         "released": "2026-09-08"
       },
       {
+        "id": "tt15339570",
+        "title": "Champions",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/i46Gke8Kg3uH2K5eM0rDo4HzPtq.jpg",
+        "released": "2023-02-27"
+      },
+      {
         "id": "tt27210519",
         "title": "DEVO",
         "thumbnail": "https://image.tmdb.org/t/p/w500/6aO7f1J5kr8SlSqHnHpYawzHPAS.jpg",
         "released": "2024-01-21"
       },
       {
-        "id": "tt3915174",
-        "title": "Puss in Boots: The Last Wish",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
-        "released": "2022-11-25"
+        "id": "tt8041270",
+        "title": "Jurassic World Dominion",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jbAvCACjLf1ZG0unB2tdmx5HAf1.jpg",
+        "released": "2022-05-23"
+      },
+      {
+        "id": "tt31844586",
+        "title": "Sisu: Road to Revenge",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/roCMOuMQ55Z2TxVx1vZZTevlo0n.jpg",
+        "released": "2025-09-21"
       },
       {
         "id": "tt15782690",
@@ -3117,16 +3135,10 @@
         "released": "2023-09-06"
       },
       {
-        "id": "tt2258337",
-        "title": "Eega",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pX7fn4EZrg2YFlV4GNMIfHDOQZ6.jpg",
-        "released": "2012-07-05"
-      },
-      {
-        "id": "tt1825157",
-        "title": "The Double",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7kNcpmP1Pe9fWLKEbEOX5GEWueC.jpg",
-        "released": "2013-09-07"
+        "id": "tt3915174",
+        "title": "Puss in Boots: The Last Wish",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/kuf6dutpsT0vSVehic3EZIqkOBt.jpg",
+        "released": "2022-11-25"
       },
       {
         "id": "tt3236120",
@@ -3135,16 +3147,22 @@
         "released": "2015-01-27"
       },
       {
+        "id": "tt2258337",
+        "title": "Eega",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/pX7fn4EZrg2YFlV4GNMIfHDOQZ6.jpg",
+        "released": "2012-07-05"
+      },
+      {
         "id": "tt33039440",
         "title": "The Wrong Paris",
         "thumbnail": "https://image.tmdb.org/t/p/w500/A0KRoR842OgNByCfw9iFHbWoeR9.jpg",
         "released": "2025-09-11"
       },
       {
-        "id": "tt23149780",
-        "title": "Eden",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jbFEESMVbpJU8IjZBjiWGJdEsxR.jpg",
-        "released": "2024-09-07"
+        "id": "tt1825157",
+        "title": "The Double",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7kNcpmP1Pe9fWLKEbEOX5GEWueC.jpg",
+        "released": "2013-09-07"
       },
       {
         "id": "tt3758542",
@@ -3153,22 +3171,16 @@
         "released": "2023-08-31"
       },
       {
-        "id": "tt1217613",
-        "title": "Battle: Los Angeles",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jloyGeVYZSxM9zsLFvVOWuj2ey4.jpg",
-        "released": "2011-03-08"
-      },
-      {
         "id": "tt0100318",
         "title": "Pacific Heights",
         "thumbnail": "https://image.tmdb.org/t/p/w500/9iHD6xIrGSuuMEFWhwSVGXSddY2.jpg",
         "released": "1990-09-28"
       },
       {
-        "id": "tt0432021",
-        "title": "Resident Evil: Extinction",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6yaLr7Ymg5cvbtSVi5hHwBKx35I.jpg",
-        "released": "2007-09-20"
+        "id": "tt23149780",
+        "title": "Eden",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jbFEESMVbpJU8IjZBjiWGJdEsxR.jpg",
+        "released": "2024-09-07"
       },
       {
         "id": "tt3717252",
@@ -3177,16 +3189,10 @@
         "released": "2016-11-24"
       },
       {
-        "id": "tt32536315",
-        "title": "Blue Moon",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/dVU7SNc6dgStTVdtbPLQncWxsyZ.jpg",
-        "released": "2025-02-18"
-      },
-      {
-        "id": "tt36639986",
-        "title": "I Am Frankelda",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uaqDBPmUM2TOrf1RWThVh5MEOc6.jpg",
-        "released": "2025-06-06"
+        "id": "tt0432021",
+        "title": "Resident Evil: Extinction",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6yaLr7Ymg5cvbtSVi5hHwBKx35I.jpg",
+        "released": "2007-09-20"
       },
       {
         "id": "tt2140629",
@@ -3195,10 +3201,28 @@
         "released": "2018-01-20"
       },
       {
-        "id": "tt39370903",
-        "title": "Secrets",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
-        "released": "2026-11-29"
+        "id": "tt32536315",
+        "title": "Blue Moon",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/dVU7SNc6dgStTVdtbPLQncWxsyZ.jpg",
+        "released": "2025-02-18"
+      },
+      {
+        "id": "tt1217613",
+        "title": "Battle: Los Angeles",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jloyGeVYZSxM9zsLFvVOWuj2ey4.jpg",
+        "released": "2011-03-08"
+      },
+      {
+        "id": "tt36639986",
+        "title": "I Am Frankelda",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uaqDBPmUM2TOrf1RWThVh5MEOc6.jpg",
+        "released": "2025-06-06"
+      },
+      {
+        "id": "tt2387559",
+        "title": "Delivery Man",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/huXHYDclKT4RM1OvS3O7SXYRAU0.jpg",
+        "released": "2013-10-10"
       },
       {
         "id": "tt8695030",
@@ -3207,10 +3231,10 @@
         "released": "2019-05-14"
       },
       {
-        "id": "tt3774114",
-        "title": "Snowden",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/yfK7zxNL63VWfluFuoUaJj5PdNw.jpg",
-        "released": "2016-09-15"
+        "id": "tt4045450",
+        "title": "I Know What You Did Last Summer",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8FP2ObEGIiQYQCf83gL4ZVzwZF8.jpg",
+        "released": "2025-07-15"
       },
       {
         "id": "tt1493274",
@@ -3219,28 +3243,16 @@
         "released": "2025-08-07"
       },
       {
-        "id": "tt4045450",
-        "title": "I Know What You Did Last Summer",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8FP2ObEGIiQYQCf83gL4ZVzwZF8.jpg",
-        "released": "2025-07-15"
-      },
-      {
-        "id": "tt0106582",
-        "title": "Cliffhanger",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/b28DOM54OHb1c7Lsk6Nu7Kwuonj.jpg",
-        "released": "1993-05-20"
-      },
-      {
         "id": "tt33244668",
         "title": "Anaconda",
         "thumbnail": "https://image.tmdb.org/t/p/w500/hBxN6dwrANN1ic3a4G9x6JZcR3C.jpg",
         "released": "2025-12-13"
       },
       {
-        "id": "tt4645330",
-        "title": "Denial",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cJLbcWqV6sKwPpX5uT4xaklTgQz.jpg",
-        "released": "2016-09-30"
+        "id": "tt3774114",
+        "title": "Snowden",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yfK7zxNL63VWfluFuoUaJj5PdNw.jpg",
+        "released": "2016-09-15"
       },
       {
         "id": "tt35628853",
@@ -3249,28 +3261,10 @@
         "released": "2025-06-06"
       },
       {
-        "id": "tt5895028",
-        "title": "13th",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tcKNWD6IFPPsvkpvyZ548naz0is.jpg",
-        "released": "2016-09-30"
-      },
-      {
         "id": "tt13923456",
         "title": "Mafia Mamma",
         "thumbnail": "https://image.tmdb.org/t/p/w500/hqFZqZFWWEDRCTtbTJqvrIitEKB.jpg",
         "released": "2023-04-11"
-      },
-      {
-        "id": "tt13429362",
-        "title": "In the Earth",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/a2e9GLb14xX1DFv80nsioci5Zld.jpg",
-        "released": "2021-01-29"
-      },
-      {
-        "id": "tt14209916",
-        "title": "Cocaine Bear",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg",
-        "released": "2023-02-21"
       },
       {
         "id": "tt27368237",
@@ -3279,16 +3273,34 @@
         "released": "2025-11-06"
       },
       {
+        "id": "tt0106582",
+        "title": "Cliffhanger",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/b28DOM54OHb1c7Lsk6Nu7Kwuonj.jpg",
+        "released": "1993-05-20"
+      },
+      {
+        "id": "tt13429362",
+        "title": "In the Earth",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/a2e9GLb14xX1DFv80nsioci5Zld.jpg",
+        "released": "2021-01-29"
+      },
+      {
+        "id": "tt33301434",
+        "title": "Mile End Kicks",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/qq3Q1tsxAxMqP38YTZKl8m5zmA4.jpg",
+        "released": "2025-09-04"
+      },
+      {
+        "id": "tt14209916",
+        "title": "Cocaine Bear",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gOnmaxHo0412UVr1QM5Nekv1xPi.jpg",
+        "released": "2023-02-21"
+      },
+      {
         "id": "tt0295701",
         "title": "xXx",
         "thumbnail": "https://image.tmdb.org/t/p/w500/xeEw3eLeSFmJgXZzmF2Efww0q3s.jpg",
         "released": "2002-08-09"
-      },
-      {
-        "id": "tt7711170",
-        "title": "Alone",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/n9OzZmPMnVrV0cMQ7amX0DtBkQH.jpg",
-        "released": "2020-03-01"
       },
       {
         "id": "tt7873348",
@@ -3303,10 +3315,10 @@
         "released": "2007-03-12"
       },
       {
-        "id": "tt1452628",
-        "title": "Vanishing on 7th Street",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8LkZFmL2UHbmP7UnjlRP5gqvvqh.jpg",
-        "released": "2010-09-11"
+        "id": "tt7711170",
+        "title": "Alone",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/n9OzZmPMnVrV0cMQ7amX0DtBkQH.jpg",
+        "released": "2020-03-01"
       },
       {
         "id": "tt1333644",
@@ -3315,16 +3327,16 @@
         "released": "2025-09-03"
       },
       {
+        "id": "tt1452628",
+        "title": "Vanishing on 7th Street",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/8LkZFmL2UHbmP7UnjlRP5gqvvqh.jpg",
+        "released": "2010-09-11"
+      },
+      {
         "id": "tt0268380",
         "title": "Ice Age",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gLhHHZUzeseRXShoDyC4VqLgsNv.jpg",
         "released": "2002-03-10"
-      },
-      {
-        "id": "tt0409847",
-        "title": "Cowboys & Aliens",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9uZsGCP4rvOHVGCpMpYq5gNCuNI.jpg",
-        "released": "2011-07-29"
       },
       {
         "id": "tt35627915",
@@ -3333,16 +3345,22 @@
         "released": "2025-11-11"
       },
       {
-        "id": "tt0119008",
-        "title": "Donnie Brasco",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg",
-        "released": "1997-02-24"
+        "id": "tt0409847",
+        "title": "Cowboys & Aliens",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9uZsGCP4rvOHVGCpMpYq5gNCuNI.jpg",
+        "released": "2011-07-29"
       },
       {
         "id": "tt14444726",
         "title": "TÁR",
         "thumbnail": "https://image.tmdb.org/t/p/w500/dRVAlaU0vbG6hMf2K45NSiIyoUe.jpg",
         "released": "2022-09-01"
+      },
+      {
+        "id": "tt0119008",
+        "title": "Donnie Brasco",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xtKLvpOfARi1XVm8u2FTdhY5Piq.jpg",
+        "released": "1997-02-24"
       },
       {
         "id": "tt0298203",
@@ -3357,22 +3375,10 @@
         "released": "2013-08-07"
       },
       {
-        "id": "tt1279935",
-        "title": "Date Night",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9ftaHHJW2IrtnGbazdn5SP8V7Cf.jpg",
-        "released": "2010-04-08"
-      },
-      {
         "id": "tt33053440",
         "title": "Champagne Problems",
         "thumbnail": "https://image.tmdb.org/t/p/w500/a66w2eVNFHMgevJlw0d6f4TTrrD.jpg",
         "released": "2025-11-18"
-      },
-      {
-        "id": "tt3195644",
-        "title": "Insidious: Chapter 3",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/iDdGfdNvY1EX0uDdA4Ru77fwMfc.jpg",
-        "released": "2015-05-28"
       },
       {
         "id": "tt1413495",
@@ -3387,6 +3393,12 @@
         "released": "2025-06-07"
       },
       {
+        "id": "tt3195644",
+        "title": "Insidious: Chapter 3",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/iDdGfdNvY1EX0uDdA4Ru77fwMfc.jpg",
+        "released": "2015-05-28"
+      },
+      {
         "id": "tt5113044",
         "title": "Minions: The Rise of Gru",
         "thumbnail": "https://image.tmdb.org/t/p/w500/4dBDk1LPdvdhcZdjQBmdXwiVKUA.jpg",
@@ -3399,22 +3411,16 @@
         "released": "2012-09-21"
       },
       {
-        "id": "tt0211933",
-        "title": "Awake",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xqooV6lR1Kdx4Q52Sim0aGbDTYP.jpg",
-        "released": "2007-11-28"
+        "id": "tt35219851",
+        "title": "My Secret Santa",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tpOAzBasKPsKwsUtPZOx1Mzuqq3.jpg",
+        "released": "2025-12-02"
       },
       {
         "id": "tt7322224",
         "title": "Triangle of Sadness",
         "thumbnail": "https://image.tmdb.org/t/p/w500/k9eLozCgCed5FGTSdHu0bBElAV8.jpg",
         "released": "2022-05-21"
-      },
-      {
-        "id": "tt35219851",
-        "title": "My Secret Santa",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tpOAzBasKPsKwsUtPZOx1Mzuqq3.jpg",
-        "released": "2025-12-02"
       },
       {
         "id": "tt7014006",
@@ -3435,10 +3441,10 @@
         "released": "2017-09-09"
       },
       {
-        "id": "tt38420997",
-        "title": "The Gospel of Christmas",
-        "thumbnail": "https://images.justwatch.com/poster/355393985/s332/img",
-        "released": "2026-11-11"
+        "id": "tt0211933",
+        "title": "Awake",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xqooV6lR1Kdx4Q52Sim0aGbDTYP.jpg",
+        "released": "2007-11-28"
       },
       {
         "id": "tt30150769",
@@ -3447,16 +3453,28 @@
         "released": "2025-06-07"
       },
       {
-        "id": "tt1674782",
-        "title": "Karate Kid: Legends",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg",
-        "released": "2025-05-08"
+        "id": "tt4645330",
+        "title": "Denial",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cJLbcWqV6sKwPpX5uT4xaklTgQz.jpg",
+        "released": "2016-09-30"
+      },
+      {
+        "id": "tt38420997",
+        "title": "The Gospel of Christmas",
+        "thumbnail": "https://images.justwatch.com/poster/355393985/s332/img",
+        "released": "2026-11-11"
       },
       {
         "id": "tt0248667",
         "title": "Ali",
         "thumbnail": "https://image.tmdb.org/t/p/w500/32l3FaCzs8cXWps6hkgNJAcOsP.jpg",
         "released": "2001-12-10"
+      },
+      {
+        "id": "tt1674782",
+        "title": "Karate Kid: Legends",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg",
+        "released": "2025-05-08"
       },
       {
         "id": "tt11389748",
@@ -3477,12 +3495,6 @@
         "released": "2025-06-11"
       },
       {
-        "id": "tt0095253",
-        "title": "The Great Outdoors",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zxIoPZiqKOxrWvieumpxA6bOgkt.jpg",
-        "released": "1988-06-17"
-      },
-      {
         "id": "tt20315818",
         "title": "Ezra",
         "thumbnail": "https://image.tmdb.org/t/p/w500/uXSajviZLZhYUSNL41y1PJ9RisB.jpg",
@@ -3495,10 +3507,22 @@
         "released": "2004-10-30"
       },
       {
+        "id": "tt0095253",
+        "title": "The Great Outdoors",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zxIoPZiqKOxrWvieumpxA6bOgkt.jpg",
+        "released": "1988-06-17"
+      },
+      {
         "id": "tt7264336",
         "title": "Sunday Best: The Untold Story of Ed Sullivan",
         "thumbnail": "https://image.tmdb.org/t/p/w500/8H0zOTMicKZ1DqgMhipGHnr7BRA.jpg",
         "released": "2023-06-11"
+      },
+      {
+        "id": "tt0091799",
+        "title": "Psycho III",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/Apzx9D0fNAj07c7KYSvjGax9R3.jpg",
+        "released": "1986-04-02"
       },
       {
         "id": "tt0213149",
@@ -3513,18 +3537,6 @@
         "released": "2023-09-05"
       },
       {
-        "id": "tt0091799",
-        "title": "Psycho III",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/Apzx9D0fNAj07c7KYSvjGax9R3.jpg",
-        "released": "1986-04-02"
-      },
-      {
-        "id": "tt19869662",
-        "title": "Irena's Vow",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/lN6iCgTgpNlylelUctrA29wJx4W.jpg",
-        "released": "2023-09-10"
-      },
-      {
         "id": "tt2345759",
         "title": "The Mummy",
         "thumbnail": "https://image.tmdb.org/t/p/w500/zxkY8byBnCsXodEYpK8tmwEGXBI.jpg",
@@ -3537,16 +3549,10 @@
         "released": "1988-04-16"
       },
       {
-        "id": "tt10720352",
-        "title": "Arthur the King",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zkKB3kOun5DKAkm61pHvLbrjxfa.jpg",
-        "released": "2024-02-19"
-      },
-      {
-        "id": "tt13650700",
-        "title": "A Big Bold Beautiful Journey",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/uMAkmQlKthQpTMiyPAKOYK3JnMs.jpg",
-        "released": "2025-09-11"
+        "id": "tt19869662",
+        "title": "Irena's Vow",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/lN6iCgTgpNlylelUctrA29wJx4W.jpg",
+        "released": "2023-09-10"
       },
       {
         "id": "tt6210996",
@@ -3555,16 +3561,22 @@
         "released": "2018-03-16"
       },
       {
+        "id": "tt10720352",
+        "title": "Arthur the King",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zkKB3kOun5DKAkm61pHvLbrjxfa.jpg",
+        "released": "2024-02-19"
+      },
+      {
         "id": "tt7014378",
         "title": "The Summit of the Gods",
         "thumbnail": "https://image.tmdb.org/t/p/w500/uzvwwdsTXIUweKYhp8Eo7uidzr5.jpg",
         "released": "2021-07-10"
       },
       {
-        "id": "tt10365912",
-        "title": "Becoming Led Zeppelin",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
-        "released": "2025-02-05"
+        "id": "tt13650700",
+        "title": "A Big Bold Beautiful Journey",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/uMAkmQlKthQpTMiyPAKOYK3JnMs.jpg",
+        "released": "2025-09-11"
       },
       {
         "id": "tt14824590",
@@ -3573,16 +3585,16 @@
         "released": "2022-10-31"
       },
       {
+        "id": "tt10365912",
+        "title": "Becoming Led Zeppelin",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
+        "released": "2025-02-05"
+      },
+      {
         "id": "tt0087538",
         "title": "The Karate Kid",
         "thumbnail": "https://image.tmdb.org/t/p/w500/1mp4ViklKvA0WXXsNvNx0RBuiit.jpg",
         "released": "1984-06-22"
-      },
-      {
-        "id": "tt37969239",
-        "title": "The Bend in the River",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wjdsle7hI2dw0Z7yAump1I19E3i.jpg",
-        "released": "2025-08-30"
       },
       {
         "id": "tt10521092",
@@ -3591,16 +3603,16 @@
         "released": "2020-12-14"
       },
       {
-        "id": "tt32376165",
-        "title": "A House of Dynamite",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/eB3Tl6xo9VNiN6YIi9XV44v6dab.jpg",
-        "released": "2025-09-02"
-      },
-      {
         "id": "tt14781036",
         "title": "Inside",
         "thumbnail": "https://image.tmdb.org/t/p/w500/dXsiWJWwGwYwOQ6DfYFt5pPBMwT.jpg",
         "released": "2023-02-20"
+      },
+      {
+        "id": "tt32376165",
+        "title": "A House of Dynamite",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/eB3Tl6xo9VNiN6YIi9XV44v6dab.jpg",
+        "released": "2025-09-02"
       },
       {
         "id": "tt14402042",
@@ -3609,22 +3621,16 @@
         "released": "2024-06-10"
       },
       {
-        "id": "tt11286314",
-        "title": "Don't Look Up",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
-        "released": "2021-12-05"
-      },
-      {
         "id": "tt31747163",
         "title": "What Jennifer Did",
         "thumbnail": "https://image.tmdb.org/t/p/w500/r3PJPXuSArGK8tM6lBUyPUTtIbJ.jpg",
         "released": "2024-04-09"
       },
       {
-        "id": "tt2387559",
-        "title": "Delivery Man",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/huXHYDclKT4RM1OvS3O7SXYRAU0.jpg",
-        "released": "2013-10-10"
+        "id": "tt11286314",
+        "title": "Don't Look Up",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/th4E1yqsE8DGpAseLiUrI60Hf8V.jpg",
+        "released": "2021-12-05"
       },
       {
         "id": "tt35882698",
@@ -3637,12 +3643,6 @@
         "title": "The Elixir",
         "thumbnail": "https://image.tmdb.org/t/p/w500/A6aJLPhtmin9ZTWC2h7dnrMHU4z.jpg",
         "released": "2025-10-22"
-      },
-      {
-        "id": "tt38492571",
-        "title": "an open field",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg",
-        "released": "2025-11-16"
       },
       {
         "id": "tt38906516",
@@ -3669,10 +3669,10 @@
         "released": "2018-08-30"
       },
       {
-        "id": "tt50307351",
-        "title": "Tyson Fury",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
-        "released": "2026-11-27"
+        "id": "tt38492571",
+        "title": "an open field",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg",
+        "released": "2025-11-16"
       },
       {
         "id": "tt9663896",
@@ -3681,16 +3681,22 @@
         "released": "2023-05-18"
       },
       {
+        "id": "tt34992378",
+        "title": "A Merry Little Ex-Mas",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/w4ytu75uJ1b0AgPd0wLm7iZMsWJ.jpg",
+        "released": "2025-11-11"
+      },
+      {
         "id": "tt3741834",
         "title": "Lion",
         "thumbnail": "https://image.tmdb.org/t/p/w500/kCELJH1tCmaRLqvwIgKDb09aEaw.jpg",
         "released": "2016-09-10"
       },
       {
-        "id": "tt34992378",
-        "title": "A Merry Little Ex-Mas",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/w4ytu75uJ1b0AgPd0wLm7iZMsWJ.jpg",
-        "released": "2025-11-11"
+        "id": "tt4058618",
+        "title": "The Thicket",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ukqWWQrJRgJym6dsTt1x3EwR2Kp.jpg",
+        "released": "2024-09-05"
       },
       {
         "id": "tt37024060",
@@ -3703,6 +3709,12 @@
         "title": "The Great Flood",
         "thumbnail": "https://image.tmdb.org/t/p/w500/1tUOZQDgZaGqZtrB21MieiXARL2.jpg",
         "released": "2025-09-18"
+      },
+      {
+        "id": "tt50662545",
+        "title": "Gianmarco Soresi: God Forbid",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
+        "released": "2026-12-03"
       },
       {
         "id": "tt35955855",
@@ -3741,34 +3753,10 @@
         "released": "2012-08-08"
       },
       {
-        "id": "tt1204977",
-        "title": "Ouija",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/gwjHlGjK2xXKpjd65BWyAMwzTWC.jpg",
-        "released": "2014-10-24"
-      },
-      {
         "id": "tt35114460",
         "title": "Scarlet",
         "thumbnail": "https://image.tmdb.org/t/p/w500/2O2tOyS4kvO9GtFPHpWmbXvfRQv.jpg",
         "released": "2025-09-04"
-      },
-      {
-        "id": "tt4058618",
-        "title": "The Thicket",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ukqWWQrJRgJym6dsTt1x3EwR2Kp.jpg",
-        "released": "2024-09-05"
-      },
-      {
-        "id": "tt8364368",
-        "title": "Crawl",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4WH6AZd473lRZ3hUp8TYiv2LfZW.jpg",
-        "released": "2019-07-10"
-      },
-      {
-        "id": "tt0360717",
-        "title": "King Kong",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg",
-        "released": "2005-12-05"
       },
       {
         "id": "tt2034800",
@@ -3777,10 +3765,10 @@
         "released": "2016-12-06"
       },
       {
-        "id": "tt16428256",
-        "title": "Suzume",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
-        "released": "2022-11-11"
+        "id": "tt1204977",
+        "title": "Ouija",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/gwjHlGjK2xXKpjd65BWyAMwzTWC.jpg",
+        "released": "2014-10-24"
       },
       {
         "id": "tt32648798",
@@ -3795,10 +3783,10 @@
         "released": "2025-01-25"
       },
       {
-        "id": "tt1478839",
-        "title": "The Art of Racing in the Rain",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mi5VN4ww0JZgRFJIaPxxTGKjUg7.jpg",
-        "released": "2019-08-08"
+        "id": "tt0360717",
+        "title": "King Kong",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6a2HY6UmD7XiDD3NokgaBAXEsD2.jpg",
+        "released": "2005-12-05"
       },
       {
         "id": "tt32244679",
@@ -3807,34 +3795,28 @@
         "released": "2024-05-05"
       },
       {
+        "id": "tt8364368",
+        "title": "Crawl",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4WH6AZd473lRZ3hUp8TYiv2LfZW.jpg",
+        "released": "2019-07-10"
+      },
+      {
         "id": "tt8228288",
         "title": "The Platform",
         "thumbnail": "https://image.tmdb.org/t/p/w500/iXvQnzy6JCAx1PiQEKXuTY04ZHl.jpg",
         "released": "2019-09-06"
       },
       {
+        "id": "tt1478839",
+        "title": "The Art of Racing in the Rain",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mi5VN4ww0JZgRFJIaPxxTGKjUg7.jpg",
+        "released": "2019-08-08"
+      },
+      {
         "id": "tt38365045",
         "title": "Mudborn",
         "thumbnail": "https://image.tmdb.org/t/p/w500/laxF5iCQbfSqjDIsoaBOJtz2C1N.jpg",
         "released": "2025-10-09"
-      },
-      {
-        "id": "tt6842770",
-        "title": "Wild Mountain Thyme",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vMW81htT6Kki8x0G4UNb7l48iIr.jpg",
-        "released": "2020-12-11"
-      },
-      {
-        "id": "tt0119528",
-        "title": "Liar Liar",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/p1habYSdC7oD3WygQ5lynU5G5rV.jpg",
-        "released": "1997-03-18"
-      },
-      {
-        "id": "tt11539996",
-        "title": "Relay",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/mpwccO2L8LUVtVTJTdgUVgoQqAo.jpg",
-        "released": "2024-08-09"
       },
       {
         "id": "tt42192165",
@@ -3849,16 +3831,34 @@
         "released": "2025-06-09"
       },
       {
+        "id": "tt6842770",
+        "title": "Wild Mountain Thyme",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vMW81htT6Kki8x0G4UNb7l48iIr.jpg",
+        "released": "2020-12-11"
+      },
+      {
+        "id": "tt11539996",
+        "title": "Relay",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mpwccO2L8LUVtVTJTdgUVgoQqAo.jpg",
+        "released": "2024-08-09"
+      },
+      {
+        "id": "tt0119528",
+        "title": "Liar Liar",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/p1habYSdC7oD3WygQ5lynU5G5rV.jpg",
+        "released": "1997-03-18"
+      },
+      {
         "id": "tt36856538",
         "title": "Trainwreck: P.I. Moms",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gACBkTDNDP2GGspeFkn7AhCpiL3.jpg",
         "released": "2025-07-21"
       },
       {
-        "id": "tt32324552",
-        "title": "Ranabaali",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
-        "released": "2026-10-15"
+        "id": "tt16428256",
+        "title": "Suzume",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yStW1TXF5s7Tbtu9KjIZEaWl6HL.jpg",
+        "released": "2022-11-11"
       },
       {
         "id": "tt28078628",
@@ -3873,10 +3873,22 @@
         "released": "2025-07-10"
       },
       {
+        "id": "tt4029412",
+        "title": "Panama",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/u9DzgsmssidygWuORgYzhi317vj.jpg",
+        "released": "2022-03-17"
+      },
+      {
         "id": "tt31137117",
         "title": "The Carman Family Deaths",
         "thumbnail": "https://image.tmdb.org/t/p/w500/yFc6F5PmAIdqpAU9wReCqLHWwMm.jpg",
         "released": "2025-11-18"
+      },
+      {
+        "id": "tt32324552",
+        "title": "Ranabaali",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/cXaCyYYbafVyMrs8rwKmxezBYPJ.jpg",
+        "released": "2026-10-15"
       },
       {
         "id": "tt1596345",
@@ -3897,18 +3909,6 @@
         "released": "2025-08-20"
       },
       {
-        "id": "tt1440129",
-        "title": "Battleship",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/9b0Im7SfedHiajTwzSL9zGyBI7M.jpg",
-        "released": "2012-04-11"
-      },
-      {
-        "id": "tt10343028",
-        "title": "Armageddon Time",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wMK717aDWhboXOiVbZ9sLBqLmKh.jpg",
-        "released": "2022-05-19"
-      },
-      {
         "id": "tt29768333",
         "title": "Last Bullet",
         "thumbnail": "https://image.tmdb.org/t/p/w500/174RoGkbfy148rkUJWy6Hq1xFQ7.jpg",
@@ -3927,6 +3927,12 @@
         "released": "2025-08-07"
       },
       {
+        "id": "tt10343028",
+        "title": "Armageddon Time",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wMK717aDWhboXOiVbZ9sLBqLmKh.jpg",
+        "released": "2022-05-19"
+      },
+      {
         "id": "tt36473825",
         "title": "Sarah Silverman: PostMortem",
         "thumbnail": "https://image.tmdb.org/t/p/w500/hPBERJFecTqReSO0jqcfL6branG.jpg",
@@ -3939,16 +3945,28 @@
         "released": "2002-01-25"
       },
       {
+        "id": "tt1440129",
+        "title": "Battleship",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/9b0Im7SfedHiajTwzSL9zGyBI7M.jpg",
+        "released": "2012-04-11"
+      },
+      {
+        "id": "tt50819963",
+        "title": "Who Killed the Banker's Widow?",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ifKH8CBPkJpu891rCx15ZRxK1fP.jpg",
+        "released": "2026-12-04"
+      },
+      {
         "id": "tt6859352",
         "title": "Support the Girls",
         "thumbnail": "https://image.tmdb.org/t/p/w500/hXfwrs8g3pY4mmaO5WDAowWLqBg.jpg",
         "released": "2018-03-09"
       },
       {
-        "id": "tt6149154",
-        "title": "Waiting for the Barbarians",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/k50gYFDfpAyxcIGjWjnXAaOM81e.jpg",
-        "released": "2019-09-06"
+        "id": "tt35836025",
+        "title": "Vishwanath & Sons",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg",
+        "released": "2026-08-14"
       },
       {
         "id": "tt8404614",
@@ -3975,10 +3993,10 @@
         "released": "2025-05-09"
       },
       {
-        "id": "tt0790636",
-        "title": "Dallas Buyers Club",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/7Fdh7gUq3plvQqxRbNYhWvDABXA.jpg",
-        "released": "2013-09-07"
+        "id": "tt6149154",
+        "title": "Waiting for the Barbarians",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k50gYFDfpAyxcIGjWjnXAaOM81e.jpg",
+        "released": "2019-09-06"
       },
       {
         "id": "tt31181421",
@@ -3993,6 +4011,12 @@
         "released": "2024-08-20"
       },
       {
+        "id": "tt0790636",
+        "title": "Dallas Buyers Club",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/7Fdh7gUq3plvQqxRbNYhWvDABXA.jpg",
+        "released": "2013-09-07"
+      },
+      {
         "id": "tt3165612",
         "title": "Sleeping with Other People",
         "thumbnail": "https://image.tmdb.org/t/p/w500/thYomS3wTYDTRZaM98ADMfBiDxm.jpg",
@@ -4003,12 +4027,6 @@
         "title": "Our Little Secret",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gkydRYX3VTqMIjJGDT7kXJ6SrfZ.jpg",
         "released": "2024-11-26"
-      },
-      {
-        "id": "tt1398426",
-        "title": "Straight Outta Compton",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/1CiLJx8Xtv3TbbFj6k7BboSmKgC.jpg",
-        "released": "2015-08-11"
       },
       {
         "id": "tt5439812",
@@ -4029,6 +4047,12 @@
         "released": "2015-05-29"
       },
       {
+        "id": "tt1398426",
+        "title": "Straight Outta Compton",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/1CiLJx8Xtv3TbbFj6k7BboSmKgC.jpg",
+        "released": "2015-08-11"
+      },
+      {
         "id": "tt3074694",
         "title": "Flowers in the Attic",
         "thumbnail": "https://image.tmdb.org/t/p/w500/owzDkkxL2DogC2mq1fgIvrlDcux.jpg",
@@ -4047,22 +4071,10 @@
         "released": "2022-08-11"
       },
       {
-        "id": "tt0118531",
-        "title": "One Eight Seven",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rPmmyspi1MZBItSvfx40qwep8ow.jpg",
-        "released": "1997-07-29"
-      },
-      {
         "id": "tt36856514",
         "title": "Trainwreck: Balloon Boy",
         "thumbnail": "https://image.tmdb.org/t/p/w500/4QpWZlGZMYrAnlQizjVIMnAXnv0.jpg",
         "released": "2025-07-14"
-      },
-      {
-        "id": "tt29280965",
-        "title": "Stolen Baby: The Murder of Heidi Broussard",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/6VZoNpXvS6iYGcOqxewrjW97e8R.jpg",
-        "released": "2023-09-23"
       },
       {
         "id": "tt9100054",
@@ -4071,28 +4083,28 @@
         "released": "2021-09-03"
       },
       {
-        "id": "tt39049795",
-        "title": "Evil Influencer: The Jodi Hildebrandt Story",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/xCawp08whOaJS434IDlBytX7sSm.jpg",
-        "released": "2025-12-30"
+        "id": "tt29280965",
+        "title": "Stolen Baby: The Murder of Heidi Broussard",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/6VZoNpXvS6iYGcOqxewrjW97e8R.jpg",
+        "released": "2023-09-23"
       },
       {
-        "id": "tt6095472",
-        "title": "The Angry Birds Movie 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
-        "released": "2019-08-02"
-      },
-      {
-        "id": "tt0455824",
-        "title": "Australia",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tFQpccGMTWe24eWxK5U9rb7tK3M.jpg",
-        "released": "2008-11-18"
+        "id": "tt0118531",
+        "title": "One Eight Seven",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rPmmyspi1MZBItSvfx40qwep8ow.jpg",
+        "released": "1997-07-29"
       },
       {
         "id": "tt0076683",
         "title": "The Sentinel",
         "thumbnail": "https://image.tmdb.org/t/p/w500/zoLuOdAD63prJP0o3Z0zRaAfwXE.jpg",
         "released": "1977-01-07"
+      },
+      {
+        "id": "tt39049795",
+        "title": "Evil Influencer: The Jodi Hildebrandt Story",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/xCawp08whOaJS434IDlBytX7sSm.jpg",
+        "released": "2025-12-30"
       },
       {
         "id": "tt2119543",
@@ -4105,6 +4117,12 @@
         "title": "Rob Peace",
         "thumbnail": "https://image.tmdb.org/t/p/w500/1BwKbTidW5QaEKb1pVY3p4u9cVg.jpg",
         "released": "2024-01-22"
+      },
+      {
+        "id": "tt6095472",
+        "title": "The Angry Birds Movie 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/ebe8hJRCwdflNQbUjRrfmqtUiNi.jpg",
+        "released": "2019-08-02"
       },
       {
         "id": "tt0337741",
@@ -4143,16 +4161,22 @@
         "released": "2023-06-12"
       },
       {
-        "id": "tt0091326",
-        "title": "The Karate Kid Part II",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/k0OwgRR6PNu7h3SiqpCbRdZWNaG.jpg",
-        "released": "1986-06-18"
-      },
-      {
         "id": "tt37458193",
         "title": "My Best Friend",
         "thumbnail": "https://image.tmdb.org/t/p/w500/wGfTFVeguXDXYrwPQ8QMFsaSK2M.jpg",
         "released": "2026-09-03"
+      },
+      {
+        "id": "tt0455824",
+        "title": "Australia",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tFQpccGMTWe24eWxK5U9rb7tK3M.jpg",
+        "released": "2008-11-18"
+      },
+      {
+        "id": "tt0091326",
+        "title": "The Karate Kid Part II",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/k0OwgRR6PNu7h3SiqpCbRdZWNaG.jpg",
+        "released": "1986-06-18"
       },
       {
         "id": "tt36856482",
@@ -4167,12 +4191,6 @@
         "released": "2024-08-31"
       },
       {
-        "id": "tt39384300",
-        "title": "Less of a Stranger",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/cXCoJk9AzGzfOSNCRDnLhfhyJHD.jpg",
-        "released": "2026-09-21"
-      },
-      {
         "id": "tt20194882",
         "title": "Lonely Planet",
         "thumbnail": "https://image.tmdb.org/t/p/w500/sH7Orig1yqa6ojMLIzLDxA2GRkH.jpg",
@@ -4185,22 +4203,10 @@
         "released": "2025-09-05"
       },
       {
-        "id": "tt14641788",
-        "title": "Enola Holmes 2",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
-        "released": "2022-11-03"
-      },
-      {
         "id": "tt41975820",
         "title": "Stavros Halkias: Uncle Stav",
         "thumbnail": "https://image.tmdb.org/t/p/w500/lVdlQbkpnETCZXN76UwQzMiJH6m.jpg",
         "released": "2026-09-08"
-      },
-      {
-        "id": "tt0373926",
-        "title": "The Interpreter",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/wTidq3J9fh8sEOAlD8WZFHVLSuB.jpg",
-        "released": "2005-04-04"
       },
       {
         "id": "tt37937880",
@@ -4215,16 +4221,16 @@
         "released": "2023-12-14"
       },
       {
+        "id": "tt14641788",
+        "title": "Enola Holmes 2",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/tegBpjM5ODoYoM1NjaiHVLEA0QM.jpg",
+        "released": "2022-11-03"
+      },
+      {
         "id": "tt0480239",
         "title": "Atlas Shrugged: Part I",
         "thumbnail": "https://image.tmdb.org/t/p/w500/tYfZIQb6ZabSUy1s1TRqSrYaAoM.jpg",
         "released": "2011-04-14"
-      },
-      {
-        "id": "tt0109836",
-        "title": "Mary Shelley's Frankenstein",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/bOwCAQsZlEKrwhPi1ejY6BS8jpL.jpg",
-        "released": "1994-11-04"
       },
       {
         "id": "tt39227597",
@@ -4257,6 +4263,12 @@
         "released": "2025-10-09"
       },
       {
+        "id": "tt0109836",
+        "title": "Mary Shelley's Frankenstein",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/bOwCAQsZlEKrwhPi1ejY6BS8jpL.jpg",
+        "released": "1994-11-04"
+      },
+      {
         "id": "tt3200980",
         "title": "Where Hope Grows",
         "thumbnail": "https://image.tmdb.org/t/p/w500/gQmOsU2hA0PrGvxGjzty1S2OO3H.jpg",
@@ -4267,6 +4279,12 @@
         "title": "Public Enemies",
         "thumbnail": "https://image.tmdb.org/t/p/w500/3KgtekisQBrHRsm2cD5UOB6Ce3k.jpg",
         "released": "2009-06-18"
+      },
+      {
+        "id": "tt0373926",
+        "title": "The Interpreter",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/wTidq3J9fh8sEOAlD8WZFHVLSuB.jpg",
+        "released": "2005-04-04"
       },
       {
         "id": "tt39147839",
@@ -4299,12 +4317,6 @@
         "released": "2025-07-31"
       },
       {
-        "id": "tt2404463",
-        "title": "The Heat",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/yERBa1y5zNUOTRKQPiDCPIc2fuv.jpg",
-        "released": "2013-06-27"
-      },
-      {
         "id": "tt27726927",
         "title": "WHAM!",
         "thumbnail": "https://image.tmdb.org/t/p/w500/mQbva3zRZz2f6Vuov0RmevYsolj.jpg",
@@ -4317,16 +4329,16 @@
         "released": "2019-09-19"
       },
       {
+        "id": "tt2404463",
+        "title": "The Heat",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/yERBa1y5zNUOTRKQPiDCPIc2fuv.jpg",
+        "released": "2013-06-27"
+      },
+      {
         "id": "tt1924245",
         "title": "Cry Macho",
         "thumbnail": "https://image.tmdb.org/t/p/w500/esrzqq7Ud8yoslFTu3J5HqTJVOQ.jpg",
         "released": "2021-09-16"
-      },
-      {
-        "id": "tt11564570",
-        "title": "Glass Onion: A Knives Out Mystery",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
-        "released": "2022-09-10"
       },
       {
         "id": "tt35048826",
@@ -4335,16 +4347,10 @@
         "released": "2025-05-05"
       },
       {
-        "id": "tt39140662",
-        "title": "Kidnapped: Elizabeth Smart",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/8yuMPfz154d0PqX5PFXmgCCuTGd.jpg",
-        "released": "2026-01-20"
-      },
-      {
-        "id": "tt8836988",
-        "title": "Avengement",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/rXPxSAYf3FdQktnOtQnvhUPMhFp.jpg",
-        "released": "2019-05-17"
+        "id": "tt11564570",
+        "title": "Glass Onion: A Knives Out Mystery",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vDGr1YdrlfbU9wxTOdpf3zChmv9.jpg",
+        "released": "2022-09-10"
       },
       {
         "id": "tt12001534",
@@ -4353,28 +4359,28 @@
         "released": "2025-08-22"
       },
       {
-        "id": "tt8075192",
-        "title": "Shoplifters",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/4nfRUOv3LX5zLn98WS1WqVBk9E9.jpg",
-        "released": "2018-05-13"
-      },
-      {
         "id": "tt33312131",
         "title": "Mantis",
         "thumbnail": "https://image.tmdb.org/t/p/w500/wuXW1OS7q6rlXN7SjL9LJ8xU0Je.jpg",
         "released": "2025-09-25"
       },
       {
+        "id": "tt8836988",
+        "title": "Avengement",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/rXPxSAYf3FdQktnOtQnvhUPMhFp.jpg",
+        "released": "2019-05-17"
+      },
+      {
+        "id": "tt8075192",
+        "title": "Shoplifters",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/4nfRUOv3LX5zLn98WS1WqVBk9E9.jpg",
+        "released": "2018-05-13"
+      },
+      {
         "id": "tt15678738",
         "title": "David",
         "thumbnail": "https://image.tmdb.org/t/p/w500/bESlrLOrsQ9gKzaGQGHXKOyIUtX.jpg",
         "released": "2025-12-08"
-      },
-      {
-        "id": "tt0247613",
-        "title": "Peppermint Candy",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jPP0gFDgdXRa1YgP8Cn8arzOHI3.jpg",
-        "released": "1999-10-14"
       },
       {
         "id": "tt32359447",
@@ -4395,6 +4401,18 @@
         "released": "2025-10-13"
       },
       {
+        "id": "tt0247613",
+        "title": "Peppermint Candy",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/jPP0gFDgdXRa1YgP8Cn8arzOHI3.jpg",
+        "released": "1999-10-14"
+      },
+      {
+        "id": "tt3262342",
+        "title": "Loving Vincent",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/56sq57kDm7XgyXBYrgJLumo0Jac.jpg",
+        "released": "2017-06-12"
+      },
+      {
         "id": "tt1175709",
         "title": "All Good Things",
         "thumbnail": "https://image.tmdb.org/t/p/w500/3RM8SyB0yHanJbYeHdgi5eLv21C.jpg",
@@ -4407,28 +4425,22 @@
         "released": "2017-01-20"
       },
       {
-        "id": "tt3262342",
-        "title": "Loving Vincent",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/56sq57kDm7XgyXBYrgJLumo0Jac.jpg",
-        "released": "2017-06-12"
-      },
-      {
         "id": "tt33098576",
         "title": "Room to Move",
         "thumbnail": "https://image.tmdb.org/t/p/w500/4UCqZj1Eki00mJUf8oyq5Vyo6QT.jpg",
         "released": "2025-06-11"
       },
       {
-        "id": "tt26926267",
-        "title": "Mother of the Bride",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/vdTvwykMWvVgdaViBVRh8IFTku5.jpg",
-        "released": "2024-05-08"
-      },
-      {
         "id": "tt10310074",
         "title": "True Things",
         "thumbnail": "https://image.tmdb.org/t/p/w500/sOgJH6gte9HtKWpulsLuEfiFZPx.jpg",
         "released": "2021-09-04"
+      },
+      {
+        "id": "tt26926267",
+        "title": "Mother of the Bride",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/vdTvwykMWvVgdaViBVRh8IFTku5.jpg",
+        "released": "2024-05-08"
       },
       {
         "id": "tt35072306",
@@ -4467,28 +4479,16 @@
         "released": "2025-01-01"
       },
       {
-        "id": "tt14205554",
-        "title": "KPop Demon Hunters",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
-        "released": "2025-06-19"
-      },
-      {
-        "id": "tt50662545",
-        "title": "Gianmarco Soresi: God Forbid",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/5XPrQ0Ls5UNNyaK0SOn4na4kM8g.jpg",
-        "released": "2026-12-03"
-      },
-      {
         "id": "tt7939766",
         "title": "I'm Thinking of Ending Things",
         "thumbnail": "https://image.tmdb.org/t/p/w500/5ynWWapdl45hJXUh0KIevxSG9JQ.jpg",
         "released": "2020-08-28"
       },
       {
-        "id": "tt8745960",
-        "title": "Daniel Isn't Real",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/zFYYFEhKS6JZvNW7gXeKeqnbcS7.jpg",
-        "released": "2019-03-09"
+        "id": "tt14205554",
+        "title": "KPop Demon Hunters",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg",
+        "released": "2025-06-19"
       },
       {
         "id": "tt38934698",
@@ -4497,16 +4497,16 @@
         "released": "2026-02-17"
       },
       {
-        "id": "tt3316960",
-        "title": "Still Alice",
-        "thumbnail": "https://image.tmdb.org/t/p/w500/jJiGGbuLW8IkEnh5073maEmIr7V.jpg",
-        "released": "2014-09-08"
-      },
-      {
         "id": "tt0109813",
         "title": "The Flintstones",
         "thumbnail": "https://image.tmdb.org/t/p/w500/qbojLbbpSaNSerWa2moIrt0C8hy.jpg",
         "released": "1994-05-27"
+      },
+      {
+        "id": "tt32944883",
+        "title": "Don't Let's Go to the Dogs Tonight",
+        "thumbnail": "https://image.tmdb.org/t/p/w500/5V59yYkVfqrhMIcKGdJZRxqWb3H.jpg",
+        "released": "2024-08-30"
       }
     ]
   }
